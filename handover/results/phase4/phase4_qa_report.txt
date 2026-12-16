@@ -1,0 +1,46 @@
+========================================================================
+PHASE 4 QA REPORT (independent)
+========================================================================
+
+--- PASS (38) ---
+  [OK] EG-selftest 20/20 passed :: pass=20/20
+  [OK] recompute Clarke A% (G global_test overall) :: recomputed=40.596 csv=40.596
+  [OK] recompute Parkes A% (G global_test overall) :: recomputed=38.985 csv=38.985
+  [OK] recompute MARD (G global_test overall) :: recomputed=44.809 csv=44.809
+  [OK] recompute Clarke A+B% (naive global_test overall) :: recomputed=76.923 csv=76.923
+  [OK] alarm tau_youden_traincv موجود :: tau=0.3981243669986725
+  [OK] youden_threshold فقط یک‌بار فراخوانی شده (نه تعریف) :: calls=['tau_youden, j_youden = youden_threshold(y_tr, score_tr)']
+  [OK] youden_threshold فقط با train_cv فراخوانی شده :: call=tau_youden, j_youden = youden_threshold(y_tr, score_tr)
+  [OK] youden_threshold با test فراخوانی نشده :: call=tau_youden, j_youden = youden_threshold(y_tr, score_tr)
+  [OK] input_validation G RMSE = 65.64±0.5 :: got=65.6365
+  [OK] input_validation checks_failed = 0 :: failed=0
+  [OK] alarm operating points has Youden row :: n=1
+  [OK] Youden tau in [0.30, 0.50] :: tau=0.3981
+  [OK] ablation G_full_22 test RMSE = 65.64±0.5 :: got=65.6365
+  [OK] event sensitivity in [0,1] (train_cv) :: sens=0.681
+  [OK] event sensitivity in [0,1] (test) :: sens=0.623
+  [OK] phase4_02_error_grid_layers.py: no XGB fit (فقط پیش‌بینی ذخیره‌شده) :: has_xgb_fit=False
+  [OK] phase4_03_alarm_events.py: no XGB fit (فقط پیش‌بینی ذخیره‌شده) :: has_xgb_fit=False
+  [OK] phase4_04: XGB fit موجود (ablation مجاز) :: ok
+  [OK] test_idx (phase4) == row_idx (phase3 g_test_predictions) :: n4=2483 n3=2483
+  [OK] y_true_reg (phase4) == y_true (phase3) :: 
+  [OK] pred_bPSO_PSO (phase4) == pred (phase3) :: 
+  [OK] predictions_long.csv rows = 9633 :: n=9633
+  [OK] predictions_long test = 2020 :: n=2020
+  [OK] predictions_long train_cv = 7613 :: n=7613
+  [OK] error_grid_results.csv rows = 96 :: n=96
+  [OK] global_test rows = 48 (8 models × 6 subgroups) :: n=48
+  [OK] patient_test rows = 24 (4 models × 6 subgroups) :: n=24
+  [OK] patient_traincv rows = 24 :: n=24
+  [OK] figure exists: fig_eg_global_comparison.png :: size=60328
+  [OK] figure exists: fig_clarke_scatter_G.png :: size=278132
+  [OK] figure exists: fig_parkes_scatter_G.png :: size=270033
+  [OK] figure exists: fig_eg_patient_layer.png :: size=36237
+  [OK] figure exists: fig_eg_e3_layering.png :: size=35922
+  [OK] figure exists: fig_alarm_operating_points.png :: size=92655
+  [OK] figure exists: fig_ablation.png :: size=61172
+  [OK] shap figure exists: shap_G/fig_shap_G_bar.png :: size=64410
+  [OK] shap figure exists: shap_cls/fig_shap_cls_bar.png :: size=50291
+
+TOTAL: 38 passed, 0 failed, 0 notes
+VERDICT: Phase 4 QA passed -> ready for final check

@@ -1,0 +1,29 @@
+[OK] A1: P_eval & all patient rows absent from base/fine-tune/cluster train sets :: (violations=0 over 66 patients x 3 model types)
+[OK] A2: P_cal ∩ P_eval = ∅ for all patients :: (overlaps=0)
+[OK] B1: bPSO_PSO features==json :: (22 vs 22)
+[OK] B2: bPSO_PSO gap==json :: 
+[OK] B3: bPSO_PSO hyperparams==json :: 
+[OK] B1: Hyb_PSO_cls features==json :: (18 vs 18)
+[OK] B2: Hyb_PSO_cls gap==json :: 
+[OK] B3: Hyb_PSO_cls hyperparams==json :: 
+[OK] B4: G reproduces Phase-2 test RMSE 65.64±0.5 (D12) :: (reproduced=65.6365)
+[OK] C1: floor rule n_cal == floor(min(50, 0.30n)) :: (violations=0)
+[OK] C2: temporal order (max P_cal origin < min P_eval origin) :: 
+[OK] C3: all patients eligible (P_eval>=10) :: (min n_eval=19)
+[OK] C4: results CSV has 66 patient rows :: (got 66)
+[OK] C5: long CSV rows == sum(n_eval) :: (9633 vs 9633)
+[OK] D1: pooled RMSE recomputed from long == summary json (all 8 cells) :: (max abs diff=0.00e+00)
+[OK] D2: per-patient RMSE spot-recompute (5 patients x 4 approaches) :: 
+[OK] D3: Wilcoxon values reproduced from results CSV :: 
+[OK] E1: cluster profiles NaN-free (D15) :: 
+[OK] E2: KMeans k=3 reproducible (same labels on re-run) :: (66/66)
+[OK] F1: A3 guard flag == (n_cal<5 or pred_cal_std==0) :: 
+[OK] F2: A3-cls guard flag == (n_pos_cal<2 or n_cal<10 or J<=0) :: 
+[OK] F3: label_A3cls == (score >= tau_p) for all windows :: (mismatches=0)
+[OK] F4: label_A0cls == (score >= 0.5) :: (mismatches=0)
+[OK] G1: all test P_eval rows are covered by g_test_predictions.npz :: (2020/2020)
+[OK] G2: test A0 predictions == G npz predictions (identical model) :: (max abs diff=5.68e-14)
+
+------------------------------------------------------------
+TOTAL: 25 passed, 0 failed
+VERDICT: Phase 3 QA passed -> ready for final check & report

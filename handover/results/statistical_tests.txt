@@ -1,0 +1,7 @@
+Statistical tests
+============================================================
+Wilcoxon bGWO-FS vs bPSO-FS (10 paired runs, best CV fitness): W=5.0, p=0.4962
+Wilcoxon Hyb-PSO vs PSO-SVM (10 paired runs): W=0.0, p=0.0020
+Wilcoxon 5-fold CV F1: Hybrid-PSO config vs default SVM: W=3.0, p=0.3125
+Hybrid-PSO vs default SVM: test F1 0.571 vs 0.600 (-4.8%)
+Hybrid-PSO vs default SVM: test AUC 0.801 vs 0.796

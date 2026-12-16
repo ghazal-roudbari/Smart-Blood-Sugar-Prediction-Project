@@ -1,0 +1,71 @@
+============================================================================
+آماره‌ی فاز ۴ — ارزیابی Error Grid (D17)
+آزمون اصلی = سطح بیمار (Wilcoxon/Friedman روی سهم Clarke A per patient)
+آزمون فرعی = سطح پنجره (McNemar روی عضویت در Clarke A)
+============================================================================
+
+### لایه: سراسری test (۸ مدل)  (n_windows=2483, n_patients=13)
+  مدل‌ها: ['naive', 'slot_naive', 'ridge', 'arima', 'xgb_default', 'bPSO_PSO', 'bGWO_PSO', 'Hyb_PSO']
+  Friedman: χ²=19.357, df=7, p=0.00714
+  رتبه‌های میانگین (کمتر=بهتر):
+    xgb_default: 3.654
+    bPSO_PSO: 3.846
+    bGWO_PSO: 3.885
+    Hyb_PSO: 3.923
+    ridge: 3.962
+    arima: 4.192
+    naive: 6.077
+    slot_naive: 6.462
+  حد بحرانی Nemenyi (α=0.05): 2.912
+  Wilcoxon جفت‌شده در برابر مدل اول (سطح بیمار):
+        slot_naive vs naive: W=43.0, p=0.8926 ns, mean_diff=-0.0005
+             ridge vs naive: W=15.0, p=0.05974 ns, mean_diff=+0.0424
+             arima vs naive: W=3.0, p=0.01252 *, mean_diff=+0.0437
+       xgb_default vs naive: W=2.0, p=0.003702 **, mean_diff=+0.0600
+          bPSO_PSO vs naive: W=14.0, p=0.02661 *, mean_diff=+0.0583
+          bGWO_PSO vs naive: W=16.0, p=0.03979 *, mean_diff=+0.0548
+           Hyb_PSO vs naive: W=10.0, p=0.02291 *, mean_diff=+0.0506
+  McNemar سطح پنجره (عضویت در Clarke A) در برابر مدل اول:
+        slot_naive vs naive: χ²=1.34, p=0.2475 ns, n01=440, n10=476
+             ridge vs naive: χ²=6.95, p=0.008387 **, n01=501, n10=420
+             arima vs naive: χ²=18.28, p=1.909e-05 ***, n01=413, n10=298
+       xgb_default vs naive: χ²=22.50, p=2.096e-06 ***, n01=486, n10=348
+          bPSO_PSO vs naive: χ²=20.33, p=6.507e-06 ***, n01=488, n10=356
+          bGWO_PSO vs naive: χ²=17.65, p=2.651e-05 ***, n01=498, n10=373
+           Hyb_PSO vs naive: χ²=21.34, p=3.845e-06 ***, n01=495, n10=359
+
+### لایه: بیمار-محور test (A0–A3)  (n_windows=2020, n_patients=13)
+  مدل‌ها: ['A0', 'A1', 'A2', 'A3']
+  Friedman: χ²=1.066, df=3, p=0.7853
+  رتبه‌های میانگین (کمتر=بهتر):
+    A2: 2.231
+    A0: 2.500
+    A3: 2.538
+    A1: 2.731
+  حد بحرانی Nemenyi (α=0.05): 1.301
+  Wilcoxon جفت‌شده در برابر مدل اول (سطح بیمار):
+                A1 vs A0: W=22.0, p=0.3281 ns, mean_diff=-0.0086
+                A2 vs A0: W=31.0, p=0.5303 ns, mean_diff=-0.0065
+                A3 vs A0: W=32.0, p=0.9292 ns, mean_diff=-0.0043
+  McNemar سطح پنجره (عضویت در Clarke A) در برابر مدل اول:
+                A1 vs A0: χ²=1.30, p=0.2534 ns, n01=174, n10=197
+                A2 vs A0: χ²=0.00, p=0.9527 ns, n01=141, n10=143
+                A3 vs A0: χ²=0.76, p=0.3829 ns, n01=118, n10=104
+
+### لایه: بیمار-محور train_cv (A0–A3)  (n_windows=7613, n_patients=53)
+  مدل‌ها: ['A0', 'A1', 'A2', 'A3']
+  Friedman: χ²=1.016, df=3, p=0.7974
+  رتبه‌های میانگین (کمتر=بهتر):
+    A2: 2.396
+    A0: 2.443
+    A3: 2.538
+    A1: 2.623
+  حد بحرانی Nemenyi (α=0.05): 0.644
+  Wilcoxon جفت‌شده در برابر مدل اول (سطح بیمار):
+                A1 vs A0: W=511.0, p=0.3127 ns, mean_diff=-0.0049
+                A2 vs A0: W=531.5, p=0.5622 ns, mean_diff=+0.0048
+                A3 vs A0: W=547.5, p=0.5179 ns, mean_diff=-0.0071
+  McNemar سطح پنجره (عضویت در Clarke A) در برابر مدل اول:
+                A1 vs A0: χ²=7.96, p=0.004774 **, n01=691, n10=801
+                A2 vs A0: χ²=17.92, p=2.306e-05 ***, n01=529, n10=677
+                A3 vs A0: χ²=26.78, p=2.28e-07 ***, n01=546, n10=732

@@ -1,0 +1,414 @@
+{
+  "seed": 42,
+  "n_disc_bits": 36,
+  "n_cont_dims": 7,
+  "group_a": [
+    "g_prev",
+    "g_prev2",
+    "gap_prev",
+    "gap_prev2",
+    "roc_mgdl_min",
+    "tw_mean_24h",
+    "tw_mean_48h",
+    "n_read_24h",
+    "n_read_48h",
+    "max_gap_48h",
+    "read_per_day_7d"
+  ],
+  "group_b": [
+    "g_now",
+    "tod_sin",
+    "tod_cos",
+    "ins_u_0_2h",
+    "ins_u_2_6h",
+    "ins_u_6_12h",
+    "ins_u_12_24h",
+    "ins_reg_0_6h",
+    "ins_long_0_6h",
+    "iob_reg",
+    "iob_long",
+    "meal_0_1h",
+    "meal_1_3h",
+    "meal_3_6h",
+    "ex_0_2h",
+    "ex_2_12h",
+    "hypo_sym_0_12h",
+    "pt_med_hist",
+    "pt_std_hist",
+    "pt_hypo_rate_hist",
+    "pt_n_hist"
+  ],
+  "hp_bounds": [
+    {
+      "name": "n_estimators",
+      "lo": 50,
+      "hi": 300,
+      "int": true,
+      "log": false
+    },
+    {
+      "name": "max_depth",
+      "lo": 3,
+      "hi": 8,
+      "int": true,
+      "log": false
+    },
+    {
+      "name": "learning_rate",
+      "lo": 0.01,
+      "hi": 0.3,
+      "int": false,
+      "log": true
+    },
+    {
+      "name": "subsample",
+      "lo": 0.6,
+      "hi": 1.0,
+      "int": false,
+      "log": false
+    },
+    {
+      "name": "colsample_bytree",
+      "lo": 0.5,
+      "hi": 1.0,
+      "int": false,
+      "log": false
+    },
+    {
+      "name": "min_child_weight",
+      "lo": 1,
+      "hi": 10,
+      "int": true,
+      "log": false
+    },
+    {
+      "name": "reg_lambda",
+      "lo": 0.1,
+      "hi": 10.0,
+      "int": false,
+      "log": true
+    }
+  ],
+  "tracks": [
+    {
+      "name": "bPSO_PSO",
+      "task": "reg",
+      "kind": "joint",
+      "pop": 20,
+      "gens": 20
+    },
+    {
+      "name": "bGWO_PSO",
+      "task": "reg",
+      "kind": "joint",
+      "pop": 20,
+      "gens": 20
+    },
+    {
+      "name": "Hyb_PSO",
+      "task": "reg",
+      "kind": "hyb",
+      "pop": 18,
+      "gens_sel": 12,
+      "gens_hp": 12
+    },
+    {
+      "name": "Hyb_PSO_cls",
+      "task": "cls",
+      "kind": "hyb",
+      "pop": 15,
+      "gens_sel": 10,
+      "gens_hp": 10
+    }
+  ],
+  "results": [
+    {
+      "algo": "bPSO_PSO",
+      "task": "reg",
+      "fitness": 74.40431774581833,
+      "cv_rmse_mean": 74.39881774581833,
+      "cv_rmse_std": 5.616243304628947,
+      "cv_rmse_per_fold": "70.813;69.989;70.400;82.121;78.671",
+      "n_features": 22,
+      "selected_ratio": 0.55,
+      "gap_strategy": "G1",
+      "n_estimators": 300,
+      "max_depth": 8,
+      "learning_rate": 0.02436,
+      "subsample": 0.6,
+      "colsample_bytree": 0.98368,
+      "min_child_weight": 1,
+      "reg_lambda": 7.6887,
+      "selected_features": "gap_prev,gap_prev2,roc_mgdl_min,tw_mean_24h,tw_mean_48h,g_now,tod_sin,tod_cos,ins_u_2_6h,ins_reg_0_6h,ins_long_0_6h,iob_long,meal_3_6h,hypo_sym_0_12h,slot_post_lunch,slot_post_supper,slot_pre_breakfast,slot_pre_lunch,slot_pre_snack,slot_pre_supper,slot_unspecified,dt_next",
+      "elapsed_s": 1979.9676532745361
+    },
+    {
+      "algo": "bGWO_PSO",
+      "task": "reg",
+      "fitness": 74.68236819217856,
+      "cv_rmse_mean": 74.67586819217856,
+      "cv_rmse_std": 5.210418888898707,
+      "cv_rmse_per_fold": "70.590;70.759;71.475;81.611;78.944",
+      "n_features": 26,
+      "selected_ratio": 0.65,
+      "gap_strategy": "G1",
+      "n_estimators": 295,
+      "max_depth": 8,
+      "learning_rate": 0.01,
+      "subsample": 0.73447,
+      "colsample_bytree": 0.63276,
+      "min_child_weight": 1,
+      "reg_lambda": 0.1,
+      "selected_features": "g_prev,g_prev2,gap_prev,roc_mgdl_min,tw_mean_24h,tw_mean_48h,n_read_24h,read_per_day_7d,g_now,tod_sin,tod_cos,ins_u_2_6h,ins_u_6_12h,ins_reg_0_6h,ins_long_0_6h,iob_reg,iob_long,meal_0_1h,meal_1_3h,meal_3_6h,ex_0_2h,ex_2_12h,hypo_sym_0_12h,pt_med_hist,pt_std_hist,dt_next",
+      "elapsed_s": 646.8127450942993
+    },
+    {
+      "algo": "Hyb_PSO",
+      "task": "reg",
+      "fitness": 74.80733963218267,
+      "cv_rmse_mean": 74.80083963218267,
+      "cv_rmse_std": 4.96152370351475,
+      "cv_rmse_per_fold": "70.892;71.570;71.205;81.213;79.126",
+      "n_features": 26,
+      "selected_ratio": 0.65,
+      "gap_strategy": "G2",
+      "n_estimators": 300,
+      "max_depth": 8,
+      "learning_rate": 0.02912,
+      "subsample": 0.74924,
+      "colsample_bytree": 0.86776,
+      "min_child_weight": 3,
+      "reg_lambda": 1.17695,
+      "selected_features": "g_prev2,gap_prev,gap_prev2,roc_mgdl_min,tw_mean_24h,tw_mean_48h,n_read_24h,read_per_day_7d,g_now,ins_u_0_2h,ins_u_6_12h,ins_u_12_24h,ins_long_0_6h,iob_reg,meal_0_1h,ex_2_12h,hypo_sym_0_12h,pt_med_hist,slot_post_lunch,slot_post_supper,slot_pre_breakfast,slot_pre_lunch,slot_pre_snack,slot_pre_supper,slot_unspecified,dt_next",
+      "elapsed_s": 702.2689101696014
+    },
+    {
+      "algo": "Hyb_PSO_cls",
+      "task": "cls",
+      "fitness": 0.7096511037600796,
+      "cv_auc_mean": 0.7119011037600795,
+      "cv_auc_std": 0.028326734387187608,
+      "cv_auc_per_fold": "0.7374;0.7326;0.7263;0.6751;0.6881",
+      "n_features": 18,
+      "selected_ratio": 0.45,
+      "gap_strategy": "G2",
+      "n_estimators": 148,
+      "max_depth": 6,
+      "learning_rate": 0.03522,
+      "subsample": 0.6175,
+      "colsample_bytree": 0.86788,
+      "min_child_weight": 10,
+      "reg_lambda": 1.01304,
+      "selected_features": "g_prev2,gap_prev,roc_mgdl_min,tw_mean_48h,n_read_24h,n_read_48h,g_now,tod_sin,tod_cos,ins_u_0_2h,ins_u_2_6h,ins_reg_0_6h,ins_long_0_6h,iob_reg,meal_3_6h,ex_0_2h,pt_hypo_rate_hist,dt_next",
+      "elapsed_s": 322.7558238506317
+    }
+  ],
+  "feature_selection_frequency": [
+    {
+      "feature": "g_now",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "gap_prev",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "tw_mean_48h",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "tw_mean_24h",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "roc_mgdl_min",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "hypo_sym_0_12h",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "dt_next",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "ins_long_0_6h",
+      "selected_count": 3,
+      "selection_freq_pct": 100.0
+    },
+    {
+      "feature": "g_prev2",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "slot_pre_snack",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "n_read_24h",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "gap_prev2",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "tod_sin",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "ins_u_6_12h",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "iob_reg",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "ins_u_2_6h",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "read_per_day_7d",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "meal_3_6h",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "meal_0_1h",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "iob_long",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "slot_pre_breakfast",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "ex_2_12h",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "pt_med_hist",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "ins_reg_0_6h",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "tod_cos",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "slot_post_supper",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "slot_pre_supper",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "slot_unspecified",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "slot_post_lunch",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "slot_pre_lunch",
+      "selected_count": 2,
+      "selection_freq_pct": 66.66666666666667
+    },
+    {
+      "feature": "g_prev",
+      "selected_count": 1,
+      "selection_freq_pct": 33.333333333333336
+    },
+    {
+      "feature": "ins_u_0_2h",
+      "selected_count": 1,
+      "selection_freq_pct": 33.333333333333336
+    },
+    {
+      "feature": "ins_u_12_24h",
+      "selected_count": 1,
+      "selection_freq_pct": 33.333333333333336
+    },
+    {
+      "feature": "pt_std_hist",
+      "selected_count": 1,
+      "selection_freq_pct": 33.333333333333336
+    },
+    {
+      "feature": "ex_0_2h",
+      "selected_count": 1,
+      "selection_freq_pct": 33.333333333333336
+    },
+    {
+      "feature": "meal_1_3h",
+      "selected_count": 1,
+      "selection_freq_pct": 33.333333333333336
+    },
+    {
+      "feature": "max_gap_48h",
+      "selected_count": 0,
+      "selection_freq_pct": 0.0
+    },
+    {
+      "feature": "n_read_48h",
+      "selected_count": 0,
+      "selection_freq_pct": 0.0
+    },
+    {
+      "feature": "pt_hypo_rate_hist",
+      "selected_count": 0,
+      "selection_freq_pct": 0.0
+    },
+    {
+      "feature": "pt_n_hist",
+      "selected_count": 0,
+      "selection_freq_pct": 0.0
+    },
+    {
+      "feature": "long_gap_flag",
+      "selected_count": 0,
+      "selection_freq_pct": 0.0
+    }
+  ],
+  "elapsed_total_s": 3651.9485483169556
+}

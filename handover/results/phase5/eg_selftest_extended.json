@@ -1,0 +1,39 @@
+{
+  "original_selftest_passed": true,
+  "new_points": [
+    {
+      "ref": 400,
+      "pred": 40,
+      "clarke": "E",
+      "parkes": "D",
+      "expected_clarke": "E",
+      "expected_parkes": "D",
+      "note": "مرجع ۴۰۰ + پیش‌بینی ۴۰ (هیپوی خیالی) — Clarke E، Parkes DL",
+      "ok": true
+    },
+    {
+      "ref": 350,
+      "pred": 80,
+      "clarke": "D",
+      "parkes": "D",
+      "expected_clarke": "D",
+      "expected_parkes": "D",
+      "note": "مرجع ۳۵۰ + پیش‌بینی ۸۰ — Clarke D (عدم تشخیص)، Parkes DL",
+      "ok": true
+    },
+    {
+      "ref": 300,
+      "pred": 60,
+      "clarke": "E",
+      "parkes": "D",
+      "expected_clarke": "E",
+      "expected_parkes": "D",
+      "note": "مرجع ۳۰۰ + پیش‌بینی ۶۰ (هیپوی خیالی) — Clarke E، Parkes DL",
+      "ok": true
+    }
+  ],
+  "new_points_passed": 3,
+  "new_points_total": 3,
+  "total_passed": 23,
+  "total_points": 23
+}

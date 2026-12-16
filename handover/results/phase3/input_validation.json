@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "name": "phase1_qa_check.py exit==0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phase1_qa_check.py failed==0",
+      "ok": true,
+      "detail": "(raw fail-mentions=1)"
+    },
+    {
+      "name": "phase2_qa_check.py exit==0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "phase2_qa_check.py failed==0",
+      "ok": true,
+      "detail": "(raw fail-mentions=1)"
+    },
+    {
+      "name": "bPSO_PSO n_features",
+      "ok": true,
+      "detail": "(decoded=22, json=22)"
+    },
+    {
+      "name": "bPSO_PSO gap_strategy",
+      "ok": true,
+      "detail": "(decoded=G1, json=G1)"
+    },
+    {
+      "name": "bPSO_PSO hyperparams match json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bPSO_PSO selected features match json",
+      "ok": true,
+      "detail": "(missing=set(), extra=set())"
+    },
+    {
+      "name": "Hyb_PSO_cls n_features",
+      "ok": true,
+      "detail": "(decoded=18, json=18)"
+    },
+    {
+      "name": "Hyb_PSO_cls gap_strategy",
+      "ok": true,
+      "detail": "(decoded=G2, json=G2)"
+    },
+    {
+      "name": "Hyb_PSO_cls hyperparams match json",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Hyb_PSO_cls selected features match json",
+      "ok": true,
+      "detail": "(missing=set(), extra=set())"
+    },
+    {
+      "name": "G test RMSE == 65.64 +/- 0.5",
+      "ok": true,
+      "detail": "(reproduced=65.6365, phase2=65.6365)"
+    },
+    {
+      "name": "windows.csv == (11975, 43)",
+      "ok": true,
+      "detail": "(got (11975, 43))"
+    },
+    {
+      "name": "66 usable patients",
+      "ok": true,
+      "detail": "(got 66)"
+    },
+    {
+      "name": "E3 list == spec note (20 patients)",
+      "ok": true,
+      "detail": "(actual=[6, 9, 11, 12, 13, 14, 15, 16, 17, 22, 23, 25, 32, 40, 44, 45, 46, 47, 57, 66])"
+    },
+    {
+      "name": "E3 test members == [14,25,40]",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "ok": true,
+  "elapsed_s": 30.56612515449524,
+  "rmse_test_reproduced": 65.63647068733891
+}

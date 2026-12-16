@@ -1,0 +1,90 @@
+UCI DATASET 34 - AIM'94 DIABETES | COMPLETE QUANTITATIVE INSPECTION
+========================================================================
+Patients (files)                 : 70
+Total event records              : 29330
+Total malformed/unparsable lines : 40
+Global date range                : 1988-03-27 to 1991-09-23
+Per-patient span (days): median 38 [min 8, max 288]
+Events per patient: median 300 [min 51, max 1327]
+Events per day: median 7.8
+
+CODE DISTRIBUTION
+------------------------------------------------------------------------
+  code 33 | Regular insulin dose       |   9518 ( 32.5%)
+  code 34 | NPH insulin dose           |   3830 ( 13.1%)
+  code 58 | Pre-breakfast glucose      |   3518 ( 12.0%)
+  code 62 | Pre-supper glucose         |   3160 ( 10.8%)
+  code 60 | Pre-lunch glucose          |   2771 (  9.4%)
+  code 48 | Unspecified glucose        |   1883 (  6.4%)
+  code 35 | Ultralente insulin dose    |   1053 (  3.6%)
+  code 57 | Unspecified glucose        |    990 (  3.4%)
+  code 64 | Pre-snack glucose          |    904 (  3.1%)
+  code 65 | Hypoglycemic symptoms      |    331 (  1.1%)
+  code 67 | More-than-usual meal       |    326 (  1.1%)
+  code 63 | Post-supper glucose        |    219 (  0.7%)
+  code 66 | Typical meal               |    154 (  0.5%)
+  code 70 | More-than-usual exercise   |    139 (  0.5%)
+  code 56 | ?                          |    119 (  0.4%)
+  code 71 | Less-than-usual exercise   |     98 (  0.3%)
+  code 72 | Special event              |     94 (  0.3%)
+  code 69 | Typical exercise           |     68 (  0.2%)
+  code 61 | Post-lunch glucose         |     66 (  0.2%)
+  code 68 | Less-than-usual meal       |     34 (  0.1%)
+  code  0 | ?                          |     33 (  0.1%)
+  code 59 | Post-breakfast glucose     |     20 (  0.1%)
+  code  4 | ?                          |      1 (  0.0%)
+  code 36 | ?                          |      1 (  0.0%)
+
+GLUCOSE READINGS (codes 48,57-64)
+------------------------------------------------------------------------
+Total valid readings             : 13518
+Mean/Median/Std (mg/dL)          : 160.2 / 149.0 / 79.9
+Min / Max                        : 15 / 499
+Severe hypoglycemia <54 mg/dL    : 5.59%
+Hypoglycemia <70 mg/dL           : 11.64%
+In target 70-180 mg/dL           : 52.33%
+Hyperglycemia >180 mg/dL         : 36.03%
+Severe hyperglycemia >250 mg/dL  : 14.39%
+
+SAMPLING REGULARITY (between consecutive glucose readings)
+------------------------------------------------------------------------
+Median inter-measurement interval: 6.00 h
+Intervals <= 3 h                 : 3.8%
+Intervals 3-8 h                  : 65.5%
+Intervals > 8 h (big gaps)       : 30.6%
+
+MODEL-USABILITY FILTER
+------------------------------------------------------------------------
+Patients with >=30 glucose readings AND insulin records : 66 / 70
+Patients with >=60 glucose readings                     : 66 / 70
+
+PER-PATIENT HEAD (10 rows of uci34_per_patient_stats.csv)
+ patient  events  bad_lines  span_days  events_per_day  glucose_n  glucose_med_interval_h  gaps_gt_8h  same_time_dup_pct  insulin_records  meal_records  exercise_records  hypo_symptoms  glucose_median  hypo_pct  hyper_pct
+       1     943          0        136             6.9        369                    8.33         191                0.0              523             0                 0             51           149.0       7.3       37.1
+       2     761          0         96             7.9        373                    6.00         101                0.0              381             0                 0              0           192.0       5.1       55.8
+       3     300          0         39             7.7        139                    5.68          41                0.0              134            10                 0              3           124.0      15.1       23.0
+       4     300          0         39             7.7        141                    5.66          35                0.0              145             6                 0              1           158.0      12.1       41.8
+       5     300          0         41             7.3        144                    5.67          40                0.0              148             2                 0              0           158.0      10.4       39.6
+       6     149          0         25             6.0         65                    6.00          22                0.0               84             0                 0              0           197.0       0.0       61.5
+       7     242          0         35             6.9        113                    6.00          37                0.0              129             0                 0              0           182.0       7.1       50.4
+       8     177          0         37             4.8        139                    5.18          42                0.7               11             8                 3             15           187.0       7.2       51.1
+       9     206          0         28             7.4         98                    5.87          16                0.0              100             3                 3              0           146.0      12.2       39.8
+      10     247          0         34             7.3        107                    6.00          52                0.0              140             0                 0              0           197.0       0.9       57.9
+
+MALFORMED LINE EXAMPLES (dataset's known annotation errors)
+------------------------------------------------------------------------
+  data-20: '06-31-1991\t07:50\t58\t149'
+  data-20: '06-31-1991\t07:50\t33\t004'
+  data-20: '06-31-1991\t07:50\t34\t024'
+  data-20: '06-31-1991\t13:30\t60\t162'
+  data-20: '06-31-1991\t13:30\t33\t005'
+  data-20: '06-31-1991\t19:45\t62\t213'
+  data-20: '06-31-1991\t19:45\t33\t011'
+  data-27: '\t138\t33\t3A'
+  data-27: '\t006\t33\t21'
+  data-27: '\t016\t33\t22'
+  data-29: '\t201\t33\t3A'
+  data-29: '\t004\t33\t21'
+  data-29: '\t018\t33\t22'
+  data-29: '\t202\t33\t3A'
+  data-29: '\t006\t33\t21'

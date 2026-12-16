@@ -1,0 +1,598 @@
+{
+  "transfer_metrics": [
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "G_frozen",
+      "n": 309167,
+      "rmse": 53.764970060481936,
+      "mae": 41.23948550033534
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "persistence",
+      "n": 309167,
+      "rmse": 20.60978300974272,
+      "mae": 14.149308739098556
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "linear_extrap",
+      "n": 309167,
+      "rmse": 29.09822026235449,
+      "mae": 14.108768230400232
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "patient_mean",
+      "n": 309167,
+      "rmse": 53.97239306013135,
+      "mae": 41.987432260243885
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "G_frozen",
+      "n": 309017,
+      "rmse": 54.29555264815765,
+      "mae": 41.59716110003128
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "persistence",
+      "n": 309017,
+      "rmse": 34.39366816518403,
+      "mae": 24.044341117501787
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "linear_extrap",
+      "n": 309017,
+      "rmse": 62.10637364857044,
+      "mae": 32.9693532177169
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "patient_mean",
+      "n": 309017,
+      "rmse": 54.14224180136031,
+      "mae": 42.10377587456513
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "G_frozen",
+      "n": 325239,
+      "rmse": 54.03003465010882,
+      "mae": 40.45494810812991
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "persistence",
+      "n": 325239,
+      "rmse": 29.99546233081309,
+      "mae": 19.43865265235629
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "linear_extrap",
+      "n": 325239,
+      "rmse": 496.9633772597924,
+      "mae": 102.7133137915072
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "patient_mean",
+      "n": 325239,
+      "rmse": 52.7122628894989,
+      "mae": 40.46001224949172
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "G_frozen",
+      "n": 323649,
+      "rmse": 54.44175395498918,
+      "mae": 40.613171319828105
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "persistence",
+      "n": 323649,
+      "rmse": 42.903452781008525,
+      "mae": 30.213481271377148
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "linear_extrap",
+      "n": 323649,
+      "rmse": 980.7078796358592,
+      "mae": 206.58572180492624
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "patient_mean",
+      "n": 323649,
+      "rmse": 52.65666894309223,
+      "mae": 40.426755301310514
+    }
+  ],
+  "error_grid_external": [
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "G_frozen",
+      "n": 309167,
+      "clarke_A": 40.611708235355,
+      "clarke_AB": 87.7014687854784,
+      "clarke_DE": 12.282358725219703,
+      "parkes_A": 39.87683032147674,
+      "parkes_AB": 88.11742521032322,
+      "parkes_DE": 1.2478692745344748,
+      "iso_frac": 0.3095996661998208,
+      "mard": 32.69937069540499
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "persistence",
+      "n": 309167,
+      "clarke_A": 84.78848001242048,
+      "clarke_AB": 98.47946255583552,
+      "clarke_DE": 1.4969256097837094,
+      "parkes_A": 87.08950179029456,
+      "parkes_AB": 99.47762859554868,
+      "parkes_DE": 0.0051751965766074,
+      "iso_frac": 0.7777932314897774,
+      "mard": 10.872210057169085
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "linear_extrap",
+      "n": 309167,
+      "clarke_A": 86.43580977271183,
+      "clarke_AB": 98.94425989837208,
+      "clarke_DE": 0.6349319299925283,
+      "parkes_A": 88.37941953701399,
+      "parkes_AB": 99.44204911908452,
+      "parkes_DE": 0.0239352841668095,
+      "iso_frac": 0.8017155776651453,
+      "mard": 10.889304596777542
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "model": "patient_mean",
+      "n": 309167,
+      "clarke_A": 40.53957893306854,
+      "clarke_AB": 88.1707944250195,
+      "clarke_DE": 11.735081687243463,
+      "parkes_A": 39.89559040906695,
+      "parkes_AB": 86.46718440195752,
+      "parkes_DE": 1.5441492785452522,
+      "iso_frac": 0.3101527653339457,
+      "mard": 35.196021630569064
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "G_frozen",
+      "n": 309017,
+      "clarke_A": 40.256361300510974,
+      "clarke_AB": 87.63271923551132,
+      "clarke_DE": 12.350776818103858,
+      "parkes_A": 39.51530174715307,
+      "parkes_AB": 87.7204166761052,
+      "parkes_DE": 1.2371487652782855,
+      "iso_frac": 0.3062323432044191,
+      "mard": 32.94014379579463
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "persistence",
+      "n": 309017,
+      "clarke_A": 67.44806920007636,
+      "clarke_AB": 96.2671956559024,
+      "clarke_DE": 3.2959351750874544,
+      "parkes_A": 70.54304455741917,
+      "parkes_AB": 96.97395288932324,
+      "parkes_DE": 0.1530660125494714,
+      "iso_frac": 0.5851522731759095,
+      "mard": 18.594157813448827
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "linear_extrap",
+      "n": 309017,
+      "clarke_A": 62.41404194591236,
+      "clarke_AB": 95.25786607209312,
+      "clarke_DE": 1.90442597009226,
+      "parkes_A": 66.63387451175825,
+      "parkes_AB": 96.16202344854813,
+      "parkes_DE": 0.2831559428769291,
+      "iso_frac": 0.5322975758615222,
+      "mard": 25.51481822039388
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "model": "patient_mean",
+      "n": 309017,
+      "clarke_A": 40.45246701637774,
+      "clarke_AB": 88.10518515162596,
+      "clarke_DE": 11.791260674979048,
+      "parkes_A": 39.79748686965442,
+      "parkes_AB": 86.3855386596854,
+      "parkes_DE": 1.566904086182961,
+      "iso_frac": 0.3094619389871754,
+      "mard": 35.294116707183875
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "G_frozen",
+      "n": 325239,
+      "clarke_A": 42.62803661307531,
+      "clarke_AB": 91.77189697422511,
+      "clarke_DE": 8.156155934558894,
+      "parkes_A": 42.69383438025575,
+      "parkes_AB": 93.00729617296818,
+      "parkes_DE": 0.4516678504115435,
+      "iso_frac": 0.3230578128699202,
+      "mard": 28.38974111895845
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "persistence",
+      "n": 325239,
+      "clarke_A": 78.58036705315168,
+      "clarke_AB": 97.94212871150138,
+      "clarke_DE": 1.1197919068746367,
+      "parkes_A": 80.39226538022808,
+      "parkes_AB": 98.33906757799647,
+      "parkes_DE": 0.1140699608595525,
+      "iso_frac": 0.6976223638616526,
+      "mard": 14.495559766385888
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "linear_extrap",
+      "n": 325239,
+      "clarke_A": 68.23689655914573,
+      "clarke_AB": 94.39058661476636,
+      "clarke_DE": 1.0189429926915283,
+      "parkes_A": 73.8416979513527,
+      "parkes_AB": 95.91069951635566,
+      "parkes_DE": 2.063713146332389,
+      "iso_frac": 0.5902582408628732,
+      "mard": 84.80568694493988
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "model": "patient_mean",
+      "n": 325239,
+      "clarke_A": 42.78053984915708,
+      "clarke_AB": 91.73223383419575,
+      "clarke_DE": 8.092202964589118,
+      "parkes_A": 42.89737700583263,
+      "parkes_AB": 90.86763887479668,
+      "parkes_DE": 0.8670546890133102,
+      "iso_frac": 0.3312702351194045,
+      "mard": 31.41256996949106
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "G_frozen",
+      "n": 323649,
+      "clarke_A": 42.73116864257266,
+      "clarke_AB": 91.65670216808952,
+      "clarke_DE": 8.263890819993264,
+      "parkes_A": 42.74507259407568,
+      "parkes_AB": 92.7396655018245,
+      "parkes_DE": 0.4643919802007731,
+      "iso_frac": 0.3250373089365331,
+      "mard": 28.492033789836125
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "persistence",
+      "n": 323649,
+      "clarke_A": 60.63760431825836,
+      "clarke_AB": 95.9934991302306,
+      "clarke_DE": 2.423613235325924,
+      "parkes_A": 63.55558027369156,
+      "parkes_AB": 95.7852488343854,
+      "parkes_DE": 0.3099036301672491,
+      "iso_frac": 0.5028379509901159,
+      "mard": 22.435792901935763
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "linear_extrap",
+      "n": 323649,
+      "clarke_A": 42.70706845996743,
+      "clarke_AB": 87.28560879224096,
+      "clarke_DE": 2.5487487988530786,
+      "parkes_A": 51.48818627587294,
+      "parkes_AB": 89.98544719742685,
+      "parkes_DE": 2.842894617316908,
+      "iso_frac": 0.3397137021897178,
+      "mard": 169.00898992405865
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "model": "patient_mean",
+      "n": 323649,
+      "clarke_A": 42.83004118659412,
+      "clarke_AB": 91.71293592750172,
+      "clarke_DE": 8.097352378657126,
+      "parkes_A": 42.93447531121678,
+      "parkes_AB": 90.89569255582435,
+      "parkes_DE": 0.8620449931870638,
+      "iso_frac": 0.331714295424982,
+      "mard": 31.392162788692545
+    }
+  ],
+  "stats": [
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "n_patients": 25,
+      "wilcoxon_G_vs_persistence_p": 5.960464477539064e-08,
+      "G_better_patients": 0,
+      "n_patients_total": 25,
+      "friedman_chi2": 55.31999999999999,
+      "friedman_p": 5.867374248306056e-12,
+      "bootstrap_ci95_lo": 57.22269897912166,
+      "bootstrap_ci95_hi": 68.50763409853135,
+      "mcnemar_p": 0.0,
+      "mcnemar_n01_persA_GnotA": 154833,
+      "mcnemar_n10_GA_persnotA": 18253
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "n_patients": 25,
+      "wilcoxon_G_vs_persistence_p": 5.960464477539064e-08,
+      "G_better_patients": 0,
+      "n_patients_total": 25,
+      "friedman_chi2": 43.896000000000015,
+      "friedman_p": 1.5879363969728522e-09,
+      "bootstrap_ci95_lo": 57.9240785843612,
+      "bootstrap_ci95_hi": 69.4113610667263,
+      "mcnemar_p": 0.0,
+      "mcnemar_n01_persA_GnotA": 121854,
+      "mcnemar_n10_GA_persnotA": 37827
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "n_patients": 17,
+      "wilcoxon_G_vs_persistence_p": 3.0517578125e-05,
+      "G_better_patients": 1,
+      "n_patients_total": 17,
+      "friedman_chi2": 27.21176470588233,
+      "friedman_p": 5.315198257825852e-06,
+      "bootstrap_ci95_lo": 47.856243120099634,
+      "bootstrap_ci95_hi": 60.61836922063264,
+      "mcnemar_p": 0.0,
+      "mcnemar_n01_persA_GnotA": 146489,
+      "mcnemar_n10_GA_persnotA": 29558
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "n_patients": 17,
+      "wilcoxon_G_vs_persistence_p": 0.0008392333984375,
+      "G_better_patients": 1,
+      "n_patients_total": 17,
+      "friedman_chi2": 39.14117647058822,
+      "friedman_p": 1.6201570983927637e-08,
+      "bootstrap_ci95_lo": 48.280765904223664,
+      "bootstrap_ci95_hi": 61.33707797609303,
+      "mcnemar_p": 0.0,
+      "mcnemar_n01_persA_GnotA": 109335,
+      "mcnemar_n10_GA_persnotA": 51381
+    }
+  ],
+  "alarm": [
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "tau": 0.3981,
+      "auc": 0.6488440382898261,
+      "sensitivity": 0.0049173878835562,
+      "specificity": 0.9968562931264304,
+      "n_windows": 309167,
+      "hypo_rate": 0.0657767484886808,
+      "n_alarms": 1008,
+      "alarms_per_patient_week": 6.573445212879517
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "tau": 0.3981,
+      "auc": 0.6492739205039012,
+      "sensitivity": 0.0047260375129227,
+      "specificity": 0.996841055198404,
+      "n_windows": 309017,
+      "hypo_rate": 0.0657342476303892,
+      "n_alarms": 1008,
+      "alarms_per_patient_week": 6.576636288318146
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "tau": 0.3981,
+      "auc": 0.6674453221016082,
+      "sensitivity": 0.0,
+      "specificity": 0.9999716550609888,
+      "n_windows": 325239,
+      "hypo_rate": 0.0237425401012793,
+      "n_alarms": 9,
+      "alarms_per_patient_week": 0.0376983401427483
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "tau": 0.3981,
+      "auc": 0.6325694730326906,
+      "sensitivity": 0.0,
+      "specificity": 0.9999715147506116,
+      "n_windows": 323649,
+      "hypo_rate": 0.02377884683716,
+      "n_alarms": 9,
+      "alarms_per_patient_week": 0.0377063155169052
+    }
+  ],
+  "episodes": [
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "n_episodes": 24,
+      "ep_sensitivity": 0.5,
+      "n_detected": 12,
+      "fp_alarms_outside_episodes": 48,
+      "fp_per_30days": 1.3415194311999017
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "n_episodes": 24,
+      "ep_sensitivity": 0.4583333333333333,
+      "n_detected": 11,
+      "fp_alarms_outside_episodes": 78,
+      "fp_per_30days": 2.1810273405136704
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "n_episodes": 21,
+      "ep_sensitivity": 0.0,
+      "n_detected": 0,
+      "fp_alarms_outside_episodes": 9,
+      "fp_per_30days": 0.1615643148974931
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "n_episodes": 21,
+      "ep_sensitivity": 0.0,
+      "n_detected": 0,
+      "fp_alarms_outside_episodes": 9,
+      "fp_per_30days": 0.1615984950724512
+    }
+  ],
+  "sparse_regime": [
+    {
+      "dataset": "hupa",
+      "model": "G",
+      "n_windows": 3956,
+      "rmse_overall": 56.59895081575819,
+      "rmse_patient_mean": 64.90056009943638,
+      "n_patients": 25,
+      "note": NaN
+    },
+    {
+      "dataset": "hupa",
+      "model": "pers",
+      "n_windows": 3956,
+      "rmse_overall": 63.10963866067458,
+      "rmse_patient_mean": 74.95582911877968,
+      "n_patients": 25,
+      "note": NaN
+    },
+    {
+      "dataset": "hupa",
+      "model": "pmean",
+      "n_windows": 3956,
+      "rmse_overall": 58.00225976759699,
+      "rmse_patient_mean": 70.75156136727936,
+      "n_patients": 25,
+      "note": NaN
+    },
+    {
+      "dataset": "t1duom",
+      "model": "G",
+      "n_windows": 3962,
+      "rmse_overall": 57.556650895204335,
+      "rmse_patient_mean": 57.75047495581391,
+      "n_patients": 17,
+      "note": NaN
+    },
+    {
+      "dataset": "t1duom",
+      "model": "pers",
+      "n_windows": 3962,
+      "rmse_overall": 66.79693278829653,
+      "rmse_patient_mean": 67.6282990437161,
+      "n_patients": 17,
+      "note": NaN
+    },
+    {
+      "dataset": "t1duom",
+      "model": "pmean",
+      "n_windows": 3962,
+      "rmse_overall": 59.86567785815791,
+      "rmse_patient_mean": 60.74791150796987,
+      "n_patients": 17,
+      "note": NaN
+    }
+  ],
+  "affine": [
+    {
+      "dataset": "hupa",
+      "horizon": "h30",
+      "rmse_G": 62.85274250216449,
+      "rmse_affine": 93.32863871612953
+    },
+    {
+      "dataset": "hupa",
+      "horizon": "h60",
+      "rmse_G": 63.64317299954688,
+      "rmse_affine": 92.10773330661192
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h30",
+      "rmse_G": 54.01440620144091,
+      "rmse_affine": 74.28833166935112
+    },
+    {
+      "dataset": "t1duom",
+      "horizon": "h60",
+      "rmse_G": 54.56002374653832,
+      "rmse_affine": 72.20064704977861
+    }
+  ],
+  "figures": [
+    "fig5_alarm_scores.png",
+    "fig5_eg_external.png",
+    "fig5_patient_scatter.png",
+    "fig5_shift_top.png",
+    "fig5_sparse_regime.png",
+    "fig5_transfer_rmse.png"
+  ]
+}

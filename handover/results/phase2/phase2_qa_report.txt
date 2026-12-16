@@ -1,0 +1,35 @@
+PHASE 2 - FINAL QA REPORT (independent verification)
+======================================================================
+n_checks=27
+
+--- PASS ---
+  [OK] train/test patient-disjoint :: overlap=0
+  [OK] folds patient-disjoint (no leakage)
+  [OK] test patients never in CV folds :: overlap=0
+  [OK] CV folds cover exactly 53 train patients
+  [OK] test patients = 13
+  [OK] train patients = 53
+  [OK] bPSO_PSO CV RMSE re-derived matches stored :: rederived=74.399 stored=74.399
+  [OK] bPSO_PSO n_features re-derived matches :: 22 vs 22
+  [OK] bPSO_PSO gap_strategy re-derived matches :: 1 vs GG1
+  [OK] bGWO_PSO CV RMSE re-derived matches stored :: rederived=74.676 stored=74.676
+  [OK] bGWO_PSO n_features re-derived matches :: 26 vs 26
+  [OK] bGWO_PSO gap_strategy re-derived matches :: 1 vs GG1
+  [OK] Hyb_PSO_cls CV AUC re-derived matches stored :: rederived=0.7119 stored=0.7119
+  [OK] no test window index appears in any CV fold train/val :: overlap=0
+  [OK] fitness uses ctx.folds only (train_cv) :: verified by construction in phase2_meta_core.MetaContext.fitness
+  [OK] final_test_results.csv matches final_eval_summary.json
+  [OK] robustness has 4 models x 10 seeds
+  [OK] statistical_tests.txt non-empty :: 2900 chars
+  [OK] Friedman p-value present in stat file
+  [OK] Wilcoxon results present
+  [OK] X has 40 columns (34 model + slot one-hot)
+  [OK] y_next not in X columns
+  [OK] y_hypo_next not in X columns
+  [OK] split_role/cv_fold/band not in X
+  [OK] g_now has no NaN
+  [OK] slot dummies are one-hot (row sums <= 1)
+  [OK] all expected artifacts present :: 27 files present
+
+TOTAL: 27 passed, 0 failed
+VERDICT: Phase 2 QA passed -> ready for final check & report

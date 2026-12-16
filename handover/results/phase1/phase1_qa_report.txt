@@ -1,0 +1,44 @@
+PHASE 1 - FINAL QA REPORT (independent verification)
+======================================================================
+windows=11975  patients=66  features=34
+bands: {'standard': 7010, 'long': 4853, 'short': 112}
+test: {'patients': 13, 'windows': 2483, 'hypo_rate_pct': 9.02, 'glucose_mean': 158.9}
+train_cv: {'patients': 53, 'windows': 9492, 'hypo_rate_pct': 11.35, 'glucose_mean': 165.1}
+h30 matched pairs=13  h60=65  (feasibility evidence)
+
+--- PASS ---
+  [OK] A1 windows only for usable patients (66) :: 66 patients
+  [OK] A2 no NaN in split columns :: 
+  [OK] A3 target in plausible glucose range :: min=15.0, max=499.0
+  [OK] A4 hypo labels consistent :: 
+  [OK] A5 severe labels consistent :: 
+  [OK] A6 dt_next in [20,1440] :: min=20.0, max=1440.0
+  [OK] A7 band column consistent with dt_next :: 
+  [OK] A8 summary n_windows matches :: 11975 vs 11975
+  [OK] A9 summary band counts match :: 
+  [OK] A10 origin_code is a glucose code :: 
+  [OK] A11 slots map correctly :: 
+  [OK] B1 g_now re-derived exactly (all rows) :: mismatches=0
+  [OK] B2 target(y_next,dt_next) re-derived exactly (all rows) :: mismatches=0
+  [OK] B3 g_prev/gap_prev re-derived exactly (all rows) :: mismatches=0
+  [OK] B4 insulin window features re-derived (400-row sample) :: mismatches=0
+  [OK] B5 meal window features re-derived (150-row sample) :: mismatches=0
+  [OK] C1 splits cover exactly usable patients :: n=66
+  [OK] C2 test patients = 13 :: 
+  [OK] C3 train patients = 53 :: 
+  [OK] C4 folds 1-5 partition train patients :: 
+  [OK] C5 fold patient counts balanced :: {1: 11, 2: 11, 3: 11, 4: 10, 5: 10}
+  [OK] C6 windows split_role matches splits table :: 
+  [OK] C7 glucose mean train vs test within 15 mg/dL :: train=165.1, test=158.9
+  [OK] C8 hypo prevalence train vs test within 5pp :: train=11.35%, test=9.02%
+  [OK] D1 coverage n_origins sums to n_windows :: 11975 vs 11975
+  [OK] D2 summary h30/h60 match :: h30=13, h60=65
+  [OK] E1 no feature with >30% NaN :: 
+  [OK] E2 every patient >=10 windows :: min=27 (pid=40)
+  [OK] F1 parse accounting raw = valid+invalid :: 
+  [OK] F2 clean rows = valid - dups :: 
+  [OK] F3 feature dictionary non-empty and covers numeric features :: 25 rows
+--- NOTES ---
+  [i] E3 patients with <100 windows (small-data subjects, relevant for personalization phase) :: {6: 61, 9: 93, 11: 55, 12: 64, 13: 85, 14: 32, 15: 68, 16: 64, 17: 93, 22: 98, 23: 83, 25: 82, 32: 50, 40: 27, 44: 99, 45: 97, 46: 90, 47: 97, 57: 90, 66: 83}
+
+TOTAL: 31 passed, 0 failed, 1 notes

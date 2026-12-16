@@ -1,0 +1,132 @@
+{
+  "seed": 42,
+  "checks": [
+    {
+      "name": "qa_report_phase1_exists_zero_failed",
+      "ok": true,
+      "detail": "phase1_qa_report.txt"
+    },
+    {
+      "name": "qa_report_phase2_exists_zero_failed",
+      "ok": true,
+      "detail": "phase2_qa_report.txt"
+    },
+    {
+      "name": "qa_report_phase3_exists_zero_failed",
+      "ok": true,
+      "detail": "phase3_qa_report.txt"
+    },
+    {
+      "name": "qa_report_phase4_exists_zero_failed",
+      "ok": true,
+      "detail": "phase4_qa_report.txt"
+    },
+    {
+      "name": "reference_rmse_reproduced_65.64±0.5",
+      "ok": true,
+      "detail": "65.6365"
+    },
+    {
+      "name": "hupa_25_patients",
+      "ok": true,
+      "detail": "n=25"
+    },
+    {
+      "name": "t1duom_min_16_patients",
+      "ok": true,
+      "detail": "n=17"
+    },
+    {
+      "name": "t1duom_units_plausible_after_x18",
+      "ok": true,
+      "detail": "[40,499]"
+    }
+  ],
+  "frozen_reg_names": [
+    "gap_prev",
+    "gap_prev2",
+    "roc_mgdl_min",
+    "tw_mean_24h",
+    "tw_mean_48h",
+    "g_now",
+    "tod_sin",
+    "tod_cos",
+    "ins_u_2_6h",
+    "ins_reg_0_6h",
+    "ins_long_0_6h",
+    "iob_long",
+    "meal_3_6h",
+    "hypo_sym_0_12h",
+    "slot_post_lunch",
+    "slot_post_supper",
+    "slot_pre_breakfast",
+    "slot_pre_lunch",
+    "slot_pre_snack",
+    "slot_pre_supper",
+    "slot_unspecified",
+    "dt_next"
+  ],
+  "frozen_cls_names": [
+    "g_prev2",
+    "gap_prev",
+    "roc_mgdl_min",
+    "tw_mean_48h",
+    "n_read_24h",
+    "n_read_48h",
+    "g_now",
+    "tod_sin",
+    "tod_cos",
+    "ins_u_0_2h",
+    "ins_u_2_6h",
+    "ins_reg_0_6h",
+    "ins_long_0_6h",
+    "iob_reg",
+    "meal_3_6h",
+    "ex_0_2h",
+    "pt_hypo_rate_hist",
+    "dt_next"
+  ],
+  "frozen_reg_params": {
+    "n_estimators": 300,
+    "max_depth": 8,
+    "learning_rate": 0.02436,
+    "subsample": 0.6,
+    "colsample_bytree": 0.98368,
+    "min_child_weight": 1,
+    "reg_lambda": 7.6887
+  },
+  "frozen_cls_params": {
+    "n_estimators": 148,
+    "max_depth": 6,
+    "learning_rate": 0.03522,
+    "subsample": 0.6175,
+    "colsample_bytree": 0.86788,
+    "min_child_weight": 10,
+    "reg_lambda": 1.01304
+  },
+  "reference_rmse_G": 65.63647068733891,
+  "hupa_glucose_stats": {
+    "n": 309392,
+    "min": 40.0,
+    "max": 444.0,
+    "mean": 141.42505110094714
+  },
+  "hupa_ingest_log_rows": 0,
+  "t1duom_glucose_stats": {
+    "n": 340201,
+    "min": 39.6,
+    "max": 498.59999999999997,
+    "mean": 147.17622302697507
+  },
+  "t1duom_ingest_log_rows": 55,
+  "hupa_median_gap_min": 5.0,
+  "t1duom_median_gap_min": 5.0,
+  "unavailable_datasets": {
+    "D1NAMO": "Zenodo blocked (403 network-level in this sandbox); Kaggle mirror is 68.7 GB total — impractical; documented per D28",
+    "OhioT1DM": "registration-gated download (request form); documented per D28"
+  },
+  "summary": {
+    "n_checks": 8,
+    "n_failed": 0
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "protocol": {
+    "P_cal_max": 50,
+    "P_cal_frac": 0.3,
+    "rounding": "floor",
+    "P_eval_min": 10
+  },
+  "n_patients": 66,
+  "n_eligible": 66,
+  "ineligible": [],
+  "cohort_layer_table": {
+    "E3|test": {
+      "n_patients": 3,
+      "n_cal_mean": 13.67,
+      "n_cal_std": 8.96,
+      "n_eval_mean": 33.33,
+      "n_eval_std": 21.46,
+      "n_eval_min": 19,
+      "n_eval_max": 58
+    },
+    "E3|train_cv": {
+      "n_patients": 17,
+      "n_cal_mean": 23.76,
+      "n_cal_std": 4.89,
+      "n_eval_mean": 56.82,
+      "n_eval_std": 11.67,
+      "n_eval_min": 35,
+      "n_eval_max": 70
+    },
+    "non-E3|test": {
+      "n_patients": 10,
+      "n_cal_mean": 42.2,
+      "n_cal_std": 6.88,
+      "n_eval_mean": 192.0,
+      "n_eval_std": 160.82,
+      "n_eval_min": 81,
+      "n_eval_max": 529
+    },
+    "non-E3|train_cv": {
+      "n_patients": 36,
+      "n_cal_mean": 40.97,
+      "n_cal_std": 8.25,
+      "n_eval_mean": 184.64,
+      "n_eval_std": 150.44,
+      "n_eval_min": 70,
+      "n_eval_max": 552
+    }
+  },
+  "e3_patients": [
+    6,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    22,
+    23,
+    25,
+    32,
+    40,
+    44,
+    45,
+    46,
+    47,
+    57,
+    66
+  ],
+  "e3_count_by_layer": {
+    "train_cv": 17,
+    "test": 3
+  },
+  "temporal_check": "all 66 patients: max(cal origin) < min(eval origin), no overlap",
+  "kmeans": {
+    "k": 3,
+    "seed": 42,
+    "n_init": 10,
+    "silhouette_train_cv": 0.22806822446532393,
+    "sizes": {
+      "0": 19,
+      "1": 31,
+      "2": 16
+    },
+    "determinism_recheck_same_labels": "66/66",
+    "ablation": [
+      {
+        "k": 2,
+        "silhouette_train_cv": 0.2734758289924309,
+        "sizes": "{\"0\": 47, \"1\": 19}"
+      },
+      {
+        "k": 3,
+        "silhouette_train_cv": 0.22806822446532393,
+        "sizes": "{\"0\": 19, \"1\": 31, \"2\": 16}"
+      },
+      {
+        "k": 4,
+        "silhouette_train_cv": 0.23682586520911578,
+        "sizes": "{\"0\": 19, \"1\": 14, \"2\": 19, \"3\": 14}"
+      },
+      {
+        "k": 5,
+        "silhouette_train_cv": 0.23446667466259838,
+        "sizes": "{\"0\": 10, \"1\": 11, \"2\": 20, \"3\": 9, \"4\": 16}"
+      }
+    ]
+  }
+}

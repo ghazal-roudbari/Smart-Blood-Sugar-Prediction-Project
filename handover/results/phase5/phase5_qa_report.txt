@@ -1,0 +1,42 @@
+
+### گروه الف — خودتستی موتور Error Grid
+[PASS] A1_original_selftest_20 — 
+[PASS] A2_extended_selftest_23 — 23/23
+
+### گروه ب — باز-اشتقاق مستقل ویژگی‌ها از سری خام (نمونه‌گیری)
+[PASS] B1_feature_rederivation — 120 مقایسه، mismatch=0
+
+### گروه پ — بازمحاسبه‌ی متریک‌ها از پیش‌بینی‌های ذخیره‌شده
+[PASS] C1_metrics_match_stored_predictions — 16 سلول
+[PASS] C2_all_prediction_keys_present — 
+
+### گروه ت — بازمحاسبه‌ی نواحی Error Grid از پیش‌بینی خام
+[PASS] D1_eg_recompute_match — 16 سلول
+
+### گروه ث — سلامت مدل‌های منجمد و parity مرجع
+[PASS] E1_reference_rmse_65.64 — 65.6365
+[PASS] E2_G_22_features — 22
+[PASS] E3_cls_18_features — 18
+[PASS] E4_G_feature_set_exact — 
+
+### گروه ج — انطباق لاگ‌های حذف و پنجره‌ها
+[PASS] F1_drop_log_consistent_hupa — پنجره‌ها=618184، لاگ حذف=450 (هر افق: پنجره+حذف ≤ خوانش‌های معتبر)
+[PASS] F2_drop_reason_only_no_target_hupa — {'NO_TARGET': 450}
+[PASS] F1_drop_log_consistent_t1duom — پنجره‌ها=648888، لاگ حذف=31394 (هر افق: پنجره+حذف ≤ خوانش‌های معتبر)
+[PASS] F2_drop_reason_only_no_target_t1duom — {'NO_TARGET': 31394}
+
+### گروه چ — ممیزی سیاست نگاشت D22/D23/D26
+[PASS] G1_policy_audit_hupa — dt_next==H، hypo_sym==0، y∈[15,499] در 618184 پنجره
+[PASS] G1_policy_audit_t1duom — dt_next==H، hypo_sym==0، y∈[15,499] در 648888 پنجره
+
+### گروه ح — بازمحاسبه‌ی متریک‌های آلارم
+[PASS] H1_alarm_recompute_match — 4 سلول؛ τ*=0.3981
+[PASS] H2_tau_is_locked_D18b — 
+
+### گروه خ — انطباق خلاصه با فایل‌ها
+[PASS] I1_summary_matches_files — transfer_metrics: 16 رکورد
+[PASS] I2_six_figures_exist_nonempty — 6 فیگور
+
+======================================================================
+نتیجه‌ی QA فاز ۵: 20 passed / 0 failed
+توجه: همه‌ی بازمحاسبه‌ها با کد مستقل و از فایل‌های خام/ذخیره‌شده انجام شده است؛ مدل‌های منجمد باز-بهینه‌سازی نشده‌اند.

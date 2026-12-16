@@ -1,0 +1,131 @@
+PHASE 3 - STEPS 3.3/3.4/3.5: ANALYSIS + STATISTICS + ROBUSTNESS + TEST
+======================================================================
+--- 3.3 patient-level analysis + E3 layering ---
+PHASE 3 - PATIENT-LEVEL ANALYSIS (P_eval metrics, per patient)
+======================================================================
+
+--- effect table: mean per-patient RMSE (mg/dL) ---
+[train_cv]  (n=53 patients)
+  A0_base           : RMSE=  77.50± 18.80  median=  77.46  MAE=  64.07
+  A1_finetune       : RMSE=  79.63± 19.27  median=  80.53  MAE=  64.94
+  A2_cluster        : RMSE=  78.22± 18.98  median=  78.67  MAE=  64.28
+  A3_calibration    : RMSE=  79.14± 18.39  median=  76.28  MAE=  65.27
+[test]  (n=13 patients)
+  A0_base           : RMSE=  73.82± 20.26  median=  74.43  MAE=  61.13
+  A1_finetune       : RMSE=  75.43± 21.07  median=  74.57  MAE=  61.99
+  A2_cluster        : RMSE=  76.47± 20.07  median=  75.40  MAE=  63.17
+  A3_calibration    : RMSE=  74.13± 22.35  median=  72.92  MAE=  60.94
+
+--- effect of personalization vs A0 (delta>0 = better than base) ---
+[train_cv]
+  A1_finetune       : mean Δ= -2.13 mg/dL  improved 12/53  d_z=-0.623  E3 Δ=-0.74 (imp 6)  non-E3 Δ=-2.79 (imp 6)  E3-vs-nonE3 MW p=0.0291
+  A2_cluster        : mean Δ= -0.73 mg/dL  improved 22/53  d_z=-0.161  E3 Δ=+0.34 (imp 9)  non-E3 Δ=-1.23 (imp 13)  E3-vs-nonE3 MW p=0.2190
+  A3_calibration    : mean Δ= -1.65 mg/dL  improved 12/53  d_z=-0.349  E3 Δ=-1.26 (imp 8)  non-E3 Δ=-1.83 (imp 4)  E3-vs-nonE3 MW p=0.6681
+[test]
+  A1_finetune       : mean Δ= -1.61 mg/dL  improved 2/13  d_z=-0.586  E3 Δ=-0.17 (imp 0)  non-E3 Δ=-2.04 (imp 2)  E3-vs-nonE3 MW p=0.2712
+  A2_cluster        : mean Δ= -2.65 mg/dL  improved 3/13  d_z=-0.461  E3 Δ=-2.76 (imp 0)  non-E3 Δ=-2.61 (imp 3)  E3-vs-nonE3 MW p=0.2867
+  A3_calibration    : mean Δ= -0.31 mg/dL  improved 6/13  d_z=-0.062  E3 Δ=-5.27 (imp 0)  non-E3 Δ=+1.18 (imp 6)  E3-vs-nonE3 MW p=0.0280
+
+--- pooled window-level RMSE (all P_eval windows of the layer) ---
+[train_cv]  (n_windows=7613)
+  A0_base           : RMSE=  74.39  MAE=  58.63  bands: short=83.01 standard=73.29 long=75.74
+  A1_finetune       : RMSE=  76.75  MAE=  59.89  bands: short=89.57 standard=75.63 long=78.01
+  A2_cluster        : RMSE=  76.53  MAE=  60.59  bands: short=85.06 standard=75.66 long=77.55
+  A3_calibration    : RMSE=  76.59  MAE=  60.83  bands: short=85.36 standard=76.01 long=77.22
+[test]  (n_windows=2020)
+  A0_base           : RMSE=  64.34  MAE=  49.60  bands: short=59.18 standard=62.68 long=67.67
+  A1_finetune       : RMSE=  65.24  MAE=  49.93  bands: short=61.23 standard=64.07 long=67.62
+  A2_cluster        : RMSE=  65.62  MAE=  50.21  bands: short=59.00 standard=64.00 long=68.93
+  A3_calibration    : RMSE=  63.91  MAE=  48.99  bands: short=57.23 standard=61.77 long=68.17
+
+--- pooled hypo-classification metrics (locked classifier head, D14) ---
+[train_cv]  n_pos=818
+  A0-cls (τ=0.50 global) : AUC=0.709  Sens=0.501  Spec=0.774  F1=0.297
+  A3-cls (τ_p per patient): AUC=0.709  Sens=0.553  Spec=0.673  F1=0.259
+[test]  n_pos=169
+  A0-cls (τ=0.50 global) : AUC=0.738  Sens=0.491  Spec=0.843  F1=0.306
+  A3-cls (τ_p per patient): AUC=0.738  Sens=0.639  Spec=0.724  F1=0.274
+--- in-sample bias diagnostic (justifies fold-out) ---
+
+--- in-sample bias diagnostic (why fold-out is required, fix 5-1) ---
+  identical window set: 7613 P_eval windows of train_cv patients
+  RMSE in-sample G      = 51.79 mg/dL  (G saw these patients' windows)
+  RMSE fold-out A0      = 74.39 mg/dL  (base never saw the patient)
+  in-sample bias gap    = 22.60 mg/dL
+  in-sample=51.79 vs fold-out=74.39 -> bias=22.60
+--- Wilcoxon / Friedman (seed=42) ---
+
+--- statistical tests (patient-level, paired; seed=42) ---
+[train_cv]  n=53 patients — Wilcoxon signed-rank, each approach vs A0 (Δ=RMSE_A0−RMSE_ap)
+  A1_finetune       : W=245.0  p=3.11e-05  ***  (improved in 12/53)
+  A2_cluster        : W=589.0  p=0.2628  ns  (improved in 22/53)
+  A3_calibration    : W=373.0  p=0.002429  **  (improved in 12/53)
+[test]  n=13 patients — Wilcoxon signed-rank, each approach vs A0 (Δ=RMSE_A0−RMSE_ap)
+  A1_finetune       : W=10.0  p=0.04086  *  (improved in 2/13)
+  A2_cluster        : W=19.0  p=0.06812  ns  (improved in 3/13)
+  A3_calibration    : W=41.0  p=0.7869  ns  (improved in 6/13)
+
+[train_cv] Friedman across A0/A1/A2/A3: chi2=20.570  p=0.0001293  (k=4, N=53)
+  average ranks (1=best):
+    A0_base           : 1.868
+    A1_finetune       : 2.925
+    A2_cluster        : 2.453
+    A3_calibration    : 2.755
+  Nemenyi CD (alpha=0.05, q=2.569 for k=4): 0.644
+
+--- paired t-test (secondary, each approach vs A0) ---
+  [train_cv] A1_finetune       : t=-4.534  p=3.431e-05
+  [train_cv] A2_cluster        : t=-1.173  p=0.2462
+  [train_cv] A3_calibration    : t=-2.540  p=0.01413
+  [test] A1_finetune       : t=-2.114  p=0.0561
+  [test] A2_cluster        : t=-1.661  p=0.1227
+  [test] A3_calibration    : t=-0.225  p=0.8256
+--- robustness: re-running full pipeline for seeds 42..51 (~5 min) ---
+  seed 42 done (elapsed 32s)
+  seed 43 done (elapsed 62s)
+  seed 44 done (elapsed 92s)
+  seed 45 done (elapsed 121s)
+  seed 46 done (elapsed 151s)
+  seed 47 done (elapsed 181s)
+  seed 48 done (elapsed 211s)
+  seed 49 done (elapsed 240s)
+  seed 50 done (elapsed 270s)
+  seed 51 done (elapsed 299s)
+
+--- robustness: 10 seeds (42..51), pooled RMSE per layer/approach ---
+                           mean    std     min     max
+layer    approach                                     
+test     A0_base         64.196  0.264  63.760  64.720
+         A1_finetune     65.300  0.268  64.965  65.951
+         A2_cluster      65.432  0.196  65.190  65.748
+         A3_calibration  64.340  0.353  63.914  64.939
+train_cv A0_base         74.289  0.076  74.152  74.425
+         A1_finetune     76.718  0.112  76.521  76.877
+         A2_cluster      76.449  0.156  76.201  76.625
+         A3_calibration  76.533  0.133  76.326  76.744
+
+--- robustness: hypo head across seeds ---
+                auc_mean  auc_std  sens_mean  sens_std  spec_mean  spec_std  f1_mean  f1_std
+layer    head                                                                               
+test     A0cls     0.739    0.005      0.454     0.019      0.847     0.004    0.290   0.009
+         A3cls     0.739    0.005      0.593     0.023      0.748     0.019    0.273   0.012
+train_cv A0cls     0.705    0.004      0.499     0.012      0.773     0.003    0.295   0.005
+         A3cls     0.705    0.004      0.526     0.025      0.672     0.018    0.247   0.006
+robustness done
+--- writing test_fewshot_results.csv ---
+
+--- TEST layer few-shot cold-start (13 patients, P_eval windows only) ---
+                           model   rmse    mae  rmse_short  rmse_standard  rmse_long    n  n_patients
+                         A0_base 64.338 49.603      59.176         62.677     67.669 2020          13
+                     A1_finetune 65.238 49.927      61.229         64.071     67.623 2020          13
+                      A2_cluster 65.616 50.206      59.004         64.002     68.925 2020          13
+                  A3_calibration 63.914 48.986      57.228         61.770     68.169 2020          13
+A0cls (locked classifier, τ=0.5)    NaN    NaN         NaN            NaN        NaN 2020          13
+         A3cls (per-patient τ_p)    NaN    NaN         NaN            NaN        NaN 2020          13
+
+Reference (global Phase-2 test evaluation, ALL 2483 test windows — different window set):
+  bPSO_PSO (G, locked global model): RMSE=65.64   <- primary reference (D12)
+  bGWO_PSO (secondary comparison):   RMSE=65.42
+  NOTE: the patient-centric P_eval subset excludes the first ~30% windows of each
+        patient, so numbers are NOT directly comparable to the global reference.
+--- RQ answers ---
