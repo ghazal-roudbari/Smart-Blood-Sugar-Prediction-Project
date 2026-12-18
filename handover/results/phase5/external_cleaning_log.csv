@@ -1,0 +1,59 @@
+dataset,patient_id,issue,detail,action
+t1duom,UOM_2301,DUP_TIMESTAMP,14499 rows,same-timestamp glucose readings averaged
+t1duom,UOM_2301,BASAL_DUP_TS,39 rows,kinds=['R']; same-ts basal averaged
+t1duom,UOM_2301,BASAL_SEMANTICS,rate (159.0 rows/day),mean 0.83 U/h -> 19.8 U/day
+t1duom,UOM_2302,BASAL_SEMANTICS,injection (0.2 rows/day),events of mean 8.6 U (-> 1.8 U/day)
+t1duom,UOM_2303,DUP_TIMESTAMP,63 rows,same-timestamp glucose readings averaged
+t1duom,UOM_2303,BASAL_MISSING,no basal file,ins_long/iob_long = 0 for this patient (flagged)
+t1duom,UOM_2304,DUP_TIMESTAMP,17226 rows,same-timestamp glucose readings averaged
+t1duom,UOM_2304,BASAL_DUP_TS,8 rows,kinds=['R']; same-ts basal averaged
+t1duom,UOM_2304,BASAL_SEMANTICS,rate (7.0 rows/day),mean 1.24 U/h -> 29.7 U/day
+t1duom,UOM_2305,BASAL_SEMANTICS,injection (0.4 rows/day),events of mean 23.0 U (-> 8.4 U/day)
+t1duom,UOM_2306,BASAL_SEMANTICS,injection (1.0 rows/day),events of mean 7.9 U (-> 7.8 U/day)
+t1duom,UOM_2307,GLU_OUT_OF_RANGE,2023-11-16 16:09:00,value_mmol=0.1
+t1duom,UOM_2307,GLU_OUT_OF_RANGE,2023-11-16 16:14:00,value_mmol=0.1
+t1duom,UOM_2307,GLU_OUT_OF_RANGE,2023-11-26 23:04:00,value_mmol=0.1
+t1duom,UOM_2307,GLU_OUT_OF_RANGE,2023-11-27 01:34:00,value_mmol=0.1
+t1duom,UOM_2307,GLU_OUT_OF_RANGE,2023-11-27 01:39:00,value_mmol=0.1
+t1duom,UOM_2307,GLU_OUT_OF_RANGE,2023-11-27 01:44:00,value_mmol=0.1
+t1duom,UOM_2307,GLU_OUT_OF_RANGE,2023-11-27 10:59:00,value_mmol=0.1
+t1duom,UOM_2307,BASAL_DUP_TS,12 rows,kinds=['R']; same-ts basal averaged
+t1duom,UOM_2307,BASAL_SEMANTICS,rate (122.9 rows/day),mean 0.39 U/h -> 9.4 U/day
+t1duom,UOM_2308,BASAL_DUP_TS,28 rows,kinds=['R']; same-ts basal averaged
+t1duom,UOM_2308,BASAL_SEMANTICS,rate (9.2 rows/day),mean 0.34 U/h -> 8.2 U/day
+t1duom,UOM_2309,BASAL_DUP_TS,16 rows,kinds=['R']; same-ts basal averaged
+t1duom,UOM_2309,BASAL_SEMANTICS,rate (7.2 rows/day),mean 0.73 U/h -> 17.6 U/day
+t1duom,UOM_2310,BASAL_DUP_TS,4 rows,kinds=['R']; same-ts basal averaged
+t1duom,UOM_2310,BASAL_SEMANTICS,rate (4.2 rows/day),mean 0.67 U/h -> 16.0 U/day
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2023-12-05 03:26:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 16:47:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 16:52:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 16:57:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:02:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:07:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:12:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:15:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:16:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:17:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:22:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:27:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:32:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:37:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:42:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:47:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:52:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 17:57:00,value_mmol=27.8
+t1duom,UOM_2313,GLU_OUT_OF_RANGE,2024-01-29 18:02:00,value_mmol=27.8
+t1duom,UOM_2313,BASAL_SEMANTICS,injection (0.8 rows/day),events of mean 65.8 U (-> 50.7 U/day)
+t1duom,UOM_2314,BASAL_SEMANTICS,injection (1.0 rows/day),events of mean 11.2 U (-> 10.9 U/day)
+t1duom,UOM_2320,DUP_TIMESTAMP,38 rows,same-timestamp glucose readings averaged
+t1duom,UOM_2320,BASAL_MISSING,no basal file,ins_long/iob_long = 0 for this patient (flagged)
+t1duom,UOM_2401,GLU_OUT_OF_RANGE,2024-05-01 03:02:00,value_mmol=27.8
+t1duom,UOM_2401,GLU_OUT_OF_RANGE,2024-05-01 03:05:00,value_mmol=27.8
+t1duom,UOM_2401,GLU_OUT_OF_RANGE,2024-05-01 03:06:00,value_mmol=27.8
+t1duom,UOM_2401,GLU_OUT_OF_RANGE,2024-05-01 03:13:00,value_mmol=27.8
+t1duom,UOM_2401,BASAL_SEMANTICS,injection (1.0 rows/day),events of mean 30.2 U (-> 29.6 U/day)
+t1duom,UOM_2403,BASAL_SEMANTICS,injection (0.0 rows/day),events of mean 12.0 U (-> 0.5 U/day)
+t1duom,UOM_2404,BASAL_MISSING,no basal file,ins_long/iob_long = 0 for this patient (flagged)
+t1duom,UOM_2405,BASAL_DUP_TS,2 rows,kinds=['L']; same-ts basal averaged
+t1duom,UOM_2405,BASAL_SEMANTICS,injection (1.7 rows/day),events of mean 15.2 U (-> 26.4 U/day)

@@ -1,0 +1,41 @@
+PHASE 3 - STEP 3.0: INPUT VALIDATION (spec v1.1)
+======================================================================
+--- running locked QA scripts (may take a couple of minutes) ---
+--- phase1_qa_check.py exit=0 (11s); tail:
+      [OK] F1 parse accounting raw = valid+invalid ::
+      [OK] F2 clean rows = valid - dups ::
+      [OK] F3 feature dictionary non-empty and covers numeric features :: 25 rows
+      --- NOTES ---
+      [i] E3 patients with <100 windows (small-data subjects, relevant for personalization phase) :: {6: 61, 9: 93, 11: 55, 12: 64, 13: 85, 14: 32, 15: 68, 16: 64, 17: 93, 22: 98, 23: 83, 25: 82, 32: 50, 40: 27, 44: 99, 45: 97, 46: 90, 47: 97, 57: 90, 66: 83}
+      TOTAL: 31 passed, 0 failed, 1 notes
+  [PASS] phase1_qa_check.py exit==0 
+  [PASS] phase1_qa_check.py failed==0 (raw fail-mentions=1)
+--- phase2_qa_check.py exit=0 (18s); tail:
+      --- artifacts inventory ---
+      [OK] all expected artifacts present :: 27 files present
+      [OK] slot dummies are one-hot (row sums <= 1)
+      [OK] all expected artifacts present :: 27 files present
+      TOTAL: 27 passed, 0 failed
+      VERDICT: Phase 2 QA passed -> ready for final check & report
+  [PASS] phase2_qa_check.py exit==0 
+  [PASS] phase2_qa_check.py failed==0 (raw fail-mentions=1)
+--- locked chromosomes ---
+windows=(11975, 43), train_cv=9492, test=2483, patients=66
+  [PASS] bPSO_PSO n_features (decoded=22, json=22)
+  [PASS] bPSO_PSO gap_strategy (decoded=G1, json=G1)
+  [PASS] bPSO_PSO hyperparams match json 
+  [PASS] bPSO_PSO selected features match json (missing=set(), extra=set())
+  [PASS] Hyb_PSO_cls n_features (decoded=18, json=18)
+  [PASS] Hyb_PSO_cls gap_strategy (decoded=G2, json=G2)
+  [PASS] Hyb_PSO_cls hyperparams match json 
+  [PASS] Hyb_PSO_cls selected features match json (missing=set(), extra=set())
+--- reproducing Phase-2 G (bPSO_PSO) global test RMSE, seed=42 ---
+  [PASS] G test RMSE == 65.64 +/- 0.5 (reproduced=65.6365, phase2=65.6365)
+  G test predictions saved -> /home/z/my-project/handover_pkg/results/phase3/g_test_predictions.npz
+  G_cls test scores saved -> /home/z/my-project/handover_pkg/results/phase3/g_cls_test_scores.npz
+--- dims & E3 list ---
+  [PASS] windows.csv == (11975, 43) (got (11975, 43))
+  [PASS] 66 usable patients (got 66)
+  [PASS] E3 list == spec note (20 patients) (actual=[6, 9, 11, 12, 13, 14, 15, 16, 17, 22, 23, 25, 32, 40, 44, 45, 46, 47, 57, 66])
+  E3 in test layer: [14, 25, 40] (expect [14, 25, 40])
+  [PASS] E3 test members == [14,25,40] 

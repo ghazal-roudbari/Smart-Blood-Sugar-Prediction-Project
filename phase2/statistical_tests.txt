@@ -1,0 +1,46 @@
+PHASE 2 - STATISTICAL TESTS (test set, 13 patients)
+============================================================
+
+Per-patient RMSE (13 test patients):
+model        naive  slot_naive   ridge   arima  xgb_default  bPSO_PSO  bGWO_PSO  Hyb_PSO
+patient_id                                                                              
+2            91.37       82.21   73.39   76.20        79.01     74.53     73.18    74.82
+4           111.21       97.85   75.80   81.14        57.10     57.31     65.12    61.56
+8           129.22      104.69   88.90   96.34       104.99     96.81     92.86    95.30
+14          140.51      113.62   99.18  107.63       100.31     90.50     93.21    96.15
+18          109.53       88.74   78.16   77.85        80.66     79.10     76.81    78.34
+19          132.91       87.28   85.12   87.03        89.89     84.02     84.43    85.97
+25           86.77       66.05   63.74   67.70        74.01     65.72     64.38    66.41
+26           74.94       68.47   61.94   59.41        63.86     61.94     60.66    62.59
+28           61.05       62.34   50.96   55.57        49.19     48.25     48.04    48.38
+30           41.57       54.03   47.02   40.33        39.67     40.71     41.10    39.34
+39          112.87       82.79   74.31   83.57        70.10     69.29     70.99    70.64
+40          125.48      102.72   99.89  121.51       106.50    102.21     98.99   100.38
+62          159.61      136.04  108.54  115.77       100.84     95.46     96.12    97.40
+
+--- Wilcoxon signed-rank (each model vs naive, paired by patient) ---
+  slot_naive    : W=5.0  p=0.0024  **  (better in 11/13 patients, mean improvement=17.71 mg/dL)
+  ridge         : W=1.0  p=0.0005  ***  (better in 12/13 patients, mean improvement=28.47 mg/dL)
+  arima         : W=0.0  p=0.0002  ***  (better in 13/13 patients, mean improvement=23.61 mg/dL)
+  xgb_default   : W=0.0  p=0.0002  ***  (better in 13/13 patients, mean improvement=27.76 mg/dL)
+  bPSO_PSO      : W=0.0  p=0.0002  ***  (better in 13/13 patients, mean improvement=31.63 mg/dL)
+  bGWO_PSO      : W=0.0  p=0.0002  ***  (better in 13/13 patients, mean improvement=31.63 mg/dL)
+  Hyb_PSO       : W=0.0  p=0.0002  ***  (better in 13/13 patients, mean improvement=30.75 mg/dL)
+
+--- Friedman test (regression models, patient-level RMSE ranks) ---
+  Friedman chi2=55.154  p=1.3898e-09  (df=7)
+  Average ranks (1=best):
+    naive         : 7.77
+    slot_naive    : 6.54
+    ridge         : 3.54
+    arima         : 4.92
+    xgb_default   : 4.85
+    bPSO_PSO      : 2.77
+    bGWO_PSO      : 2.23
+    Hyb_PSO       : 3.38
+  Nemenyi CD (alpha=0.05, approx): 2.25
+
+--- paired t-test: meta vs xgb_default (patient-level RMSE) ---
+  bPSO_PSO vs xgb_default: t=3.970 p=0.0019 (mean improvement=3.87 mg/dL)
+  bGWO_PSO vs xgb_default: t=2.648 p=0.0213 (mean improvement=3.86 mg/dL)
+  Hyb_PSO vs xgb_default: t=2.922 p=0.0128 (mean improvement=2.99 mg/dL)

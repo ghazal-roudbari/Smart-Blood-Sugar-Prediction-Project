@@ -1,0 +1,60 @@
+{
+  "phase": "4.0",
+  "timestamp": "2026-12-15T10:59:39.131708",
+  "elapsed_s": 42.9,
+  "n_test_windows": 2483,
+  "n_test_patients": 13,
+  "checks_passed": 20,
+  "checks_failed": 0,
+  "reference_rmse_G": 65.6365,
+  "expected_reference": 65.64,
+  "within_tolerance": true,
+  "bands_test": {
+    "short": 39,
+    "standard": 1595,
+    "long": 849
+  },
+  "models": [
+    "naive",
+    "slot_naive",
+    "ridge",
+    "arima",
+    "xgb_default",
+    "bPSO_PSO",
+    "bGWO_PSO",
+    "Hyb_PSO",
+    "Hyb_PSO_cls_score"
+  ],
+  "test_rmse_per_model": {
+    "naive": 91.2465,
+    "slot_naive": 79.3498,
+    "ridge": 68.5378,
+    "arima": 71.1012,
+    "xgb_default": 68.5785,
+    "bPSO_PSO": 65.6365,
+    "bGWO_PSO": 65.4202,
+    "Hyb_PSO": 66.0396
+  },
+  "check_details": [
+    "[OK] تعداد پنجره‌های test = 2483 :: n=2483",
+    "[OK] تعداد بیماران test = 13 :: n_patients=13",
+    "[OK] predictions_long.csv لایه‌ی test = 2020 پنجره :: n=2020",
+    "[OK] row_idxهای predictions_long test ⊂ test_idx سراسری :: overlap=2020/2020",
+    "[OK] G (bPSO_PSO) RMSE test = 65.64±0.5 (D12) :: RMSE=65.6365",
+    "[OK] G test row_idx انطباق با فاز ۳ npz :: max diff in row_idx",
+    "[OK] G test predictions انطباق با فاز ۳ npz (max diff < 1e-3) :: max_diff=0.00e+00",
+    "[OK] RMSE naive انطباق با فاز ۲ (|Δ|<0.5) :: got=91.2465 expected=91.2465 Δ=-0.0000",
+    "[OK] RMSE slot_naive انطباق با فاز ۲ (|Δ|<0.5) :: got=79.3498 expected=79.3498 Δ=-0.0000",
+    "[OK] RMSE ridge انطباق با فاز ۲ (|Δ|<0.5) :: got=68.5378 expected=68.5378 Δ=+0.0000",
+    "[OK] RMSE arima انطباق با فاز ۲ (|Δ|<0.5) :: got=71.1012 expected=71.1012 Δ=+0.0000",
+    "[OK] RMSE xgb_default انطباق با فاز ۲ (|Δ|<0.5) :: got=68.5785 expected=68.5785 Δ=-0.0000",
+    "[OK] RMSE bPSO_PSO انطباق با فاز ۲ (|Δ|<0.5) :: got=65.6365 expected=65.6365 Δ=-0.0000",
+    "[OK] RMSE bGWO_PSO انطباق با فاز ۲ (|Δ|<0.5) :: got=65.4202 expected=65.4202 Δ=+0.0000",
+    "[OK] RMSE Hyb_PSO انطباق با فاز ۲ (|Δ|<0.5) :: got=66.0396 expected=66.0396 Δ=+0.0000",
+    "[OK] سر هیپو امتیازها در [0,1] :: min=0.0426 max=0.8558",
+    "[OK] سر هیپو امتیاز انطباق با فاز ۳ npz (max diff < 1e-3) :: max_diff=0.00e+00",
+    "[OK] فایل فاز ۳ موجود: predictions_long.csv :: path=predictions_long.csv",
+    "[OK] فایل فاز ۳ موجود: g_test_predictions.npz :: path=g_test_predictions.npz",
+    "[OK] فایل فاز ۳ موجود: g_cls_test_scores.npz :: path=g_cls_test_scores.npz"
+  ]
+}

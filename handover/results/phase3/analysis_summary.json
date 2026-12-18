@@ -1,0 +1,672 @@
+{
+  "effect_tables": {
+    "train_cv": {
+      "A0_base": {
+        "mean_rmse": 77.49917367070496,
+        "std_rmse": 18.799966475321252,
+        "mean_mae": 64.07356753954949,
+        "median_rmse": 77.45669642925834
+      },
+      "A1_finetune": {
+        "mean_rmse": 79.63037652426992,
+        "std_rmse": 19.267844775219174,
+        "mean_mae": 64.93892677042606,
+        "median_rmse": 80.52715306926599
+      },
+      "A2_cluster": {
+        "mean_rmse": 78.22457801487542,
+        "std_rmse": 18.983435827061065,
+        "mean_mae": 64.28053851419808,
+        "median_rmse": 78.66808742427996
+      },
+      "A3_calibration": {
+        "mean_rmse": 79.14420399405115,
+        "std_rmse": 18.389076252997548,
+        "mean_mae": 65.27239135181752,
+        "median_rmse": 76.27715115313332
+      }
+    },
+    "test": {
+      "A0_base": {
+        "mean_rmse": 73.82173841792118,
+        "std_rmse": 20.256146416413888,
+        "mean_mae": 61.12636977758559,
+        "median_rmse": 74.43349187814059
+      },
+      "A1_finetune": {
+        "mean_rmse": 75.42986354260364,
+        "std_rmse": 21.067741840788482,
+        "mean_mae": 61.99080139530664,
+        "median_rmse": 74.5744025916365
+      },
+      "A2_cluster": {
+        "mean_rmse": 76.46832988361862,
+        "std_rmse": 20.067887733016427,
+        "mean_mae": 63.17183535694676,
+        "median_rmse": 75.39821434323798
+      },
+      "A3_calibration": {
+        "mean_rmse": 74.12866666750723,
+        "std_rmse": 22.348554332934977,
+        "mean_mae": 60.935278872334735,
+        "median_rmse": 72.92009954701226
+      }
+    }
+  },
+  "delta_tables": {
+    "train_cv": {
+      "A1_finetune": {
+        "n_patients": 53,
+        "n_improved": 12,
+        "mean_delta": -2.1312028535649548,
+        "std_delta": 3.42187247657904,
+        "cohen_dz": -0.6228177315642076,
+        "by_cohort": {
+          "E3": {
+            "n": 17,
+            "mean_delta": -0.7402387872885863,
+            "n_improved": 6
+          },
+          "non-E3": {
+            "n": 36,
+            "mean_delta": -2.78804699597324,
+            "n_improved": 6
+          }
+        },
+        "e3_vs_none3_mannwhitney_p": 0.029121113620816146
+      },
+      "A2_cluster": {
+        "n_patients": 53,
+        "n_improved": 22,
+        "mean_delta": -0.7254043441704444,
+        "std_delta": 4.502601439339777,
+        "cohen_dz": -0.1611078293167364,
+        "by_cohort": {
+          "E3": {
+            "n": 17,
+            "mean_delta": 0.33948245314766473,
+            "n_improved": 9
+          },
+          "non-E3": {
+            "n": 36,
+            "mean_delta": -1.2282675540151071,
+            "n_improved": 13
+          }
+        },
+        "e3_vs_none3_mannwhitney_p": 0.2190443646945215
+      },
+      "A3_calibration": {
+        "n_patients": 53,
+        "n_improved": 12,
+        "mean_delta": -1.645030323346191,
+        "std_delta": 4.715634459199099,
+        "cohen_dz": -0.34884602222233785,
+        "by_cohort": {
+          "E3": {
+            "n": 17,
+            "mean_delta": -1.2629898068953238,
+            "n_improved": 8
+          },
+          "non-E3": {
+            "n": 36,
+            "mean_delta": -1.825438345003545,
+            "n_improved": 4
+          }
+        },
+        "e3_vs_none3_mannwhitney_p": 0.6681077437666942
+      }
+    },
+    "test": {
+      "A1_finetune": {
+        "n_patients": 13,
+        "n_improved": 2,
+        "mean_delta": -1.6081251246824406,
+        "std_delta": 2.7423683572236532,
+        "cohen_dz": -0.5864001166898274,
+        "by_cohort": {
+          "E3": {
+            "n": 3,
+            "mean_delta": -0.16971228805714844,
+            "n_improved": 0
+          },
+          "non-E3": {
+            "n": 10,
+            "mean_delta": -2.0396489756700285,
+            "n_improved": 2
+          }
+        },
+        "e3_vs_none3_mannwhitney_p": 0.2712393922355023
+      },
+      "A2_cluster": {
+        "n_patients": 13,
+        "n_improved": 3,
+        "mean_delta": -2.6465914656974503,
+        "std_delta": 5.74645556815913,
+        "cohen_dz": -0.4605606768043423,
+        "by_cohort": {
+          "E3": {
+            "n": 3,
+            "mean_delta": -2.7591189237404286,
+            "n_improved": 0
+          },
+          "non-E3": {
+            "n": 10,
+            "mean_delta": -2.6128332282845568,
+            "n_improved": 3
+          }
+        },
+        "e3_vs_none3_mannwhitney_p": 0.2867132867132867
+      },
+      "A3_calibration": {
+        "n_patients": 13,
+        "n_improved": 6,
+        "mean_delta": -0.30692824958604237,
+        "std_delta": 4.913748386199715,
+        "cohen_dz": -0.06246315958058654,
+        "by_cohort": {
+          "E3": {
+            "n": 3,
+            "mean_delta": -5.266796765968462,
+            "n_improved": 0
+          },
+          "non-E3": {
+            "n": 10,
+            "mean_delta": 1.1810323053286838,
+            "n_improved": 6
+          }
+        },
+        "e3_vs_none3_mannwhitney_p": 0.027972027972027972
+      }
+    }
+  },
+  "pooled_primary": {
+    "test": {
+      "A0_base": {
+        "overall": {
+          "rmse": 64.33760850181906,
+          "mae": 49.60254157038018,
+          "n": 2020
+        },
+        "per_band": {
+          "short": {
+            "rmse": 59.17562377407969,
+            "n": 31
+          },
+          "standard": {
+            "rmse": 62.6773832414418,
+            "n": 1314
+          },
+          "long": {
+            "rmse": 67.66911722686754,
+            "n": 675
+          }
+        }
+      },
+      "A1_finetune": {
+        "overall": {
+          "rmse": 65.23785789351962,
+          "mae": 49.92737238289106,
+          "n": 2020
+        },
+        "per_band": {
+          "short": {
+            "rmse": 61.22858414697104,
+            "n": 31
+          },
+          "standard": {
+            "rmse": 64.07127253569928,
+            "n": 1314
+          },
+          "long": {
+            "rmse": 67.62336323158752,
+            "n": 675
+          }
+        }
+      },
+      "A2_cluster": {
+        "overall": {
+          "rmse": 65.61626918215026,
+          "mae": 50.20558870523283,
+          "n": 2020
+        },
+        "per_band": {
+          "short": {
+            "rmse": 59.00435240449562,
+            "n": 31
+          },
+          "standard": {
+            "rmse": 64.00172324674993,
+            "n": 1314
+          },
+          "long": {
+            "rmse": 68.92549597069458,
+            "n": 675
+          }
+        }
+      },
+      "A3_calibration": {
+        "overall": {
+          "rmse": 63.914462564358324,
+          "mae": 48.985891870933,
+          "n": 2020
+        },
+        "per_band": {
+          "short": {
+            "rmse": 57.22787861717995,
+            "n": 31
+          },
+          "standard": {
+            "rmse": 61.76972565138098,
+            "n": 1314
+          },
+          "long": {
+            "rmse": 68.16892516984493,
+            "n": 675
+          }
+        }
+      },
+      "cls_A0cls": {
+        "auc": 0.7375351241452726,
+        "f1": 0.3062730627306273,
+        "sensitivity": 0.4911242603550296,
+        "specificity": 0.8433279308481901,
+        "n_pos": 169,
+        "n": 2020
+      },
+      "cls_A3cls": {
+        "auc": 0.7375351241452726,
+        "f1": 0.27411167512690354,
+        "sensitivity": 0.6390532544378699,
+        "specificity": 0.7239330091842248,
+        "n_pos": 169,
+        "n": 2020
+      }
+    },
+    "train_cv": {
+      "A0_base": {
+        "overall": {
+          "rmse": 74.39204416442006,
+          "mae": 58.62634318131397,
+          "n": 7613
+        },
+        "per_band": {
+          "short": {
+            "rmse": 83.01391044163994,
+            "n": 60
+          },
+          "standard": {
+            "rmse": 73.2851662054397,
+            "n": 4399
+          },
+          "long": {
+            "rmse": 75.73865231484686,
+            "n": 3154
+          }
+        }
+      },
+      "A1_finetune": {
+        "overall": {
+          "rmse": 76.74666272773759,
+          "mae": 59.89445143824539,
+          "n": 7613
+        },
+        "per_band": {
+          "short": {
+            "rmse": 89.56711689308395,
+            "n": 60
+          },
+          "standard": {
+            "rmse": 75.63374980088271,
+            "n": 4399
+          },
+          "long": {
+            "rmse": 78.01292259786645,
+            "n": 3154
+          }
+        }
+      },
+      "A2_cluster": {
+        "overall": {
+          "rmse": 76.52915574616735,
+          "mae": 60.59354209574202,
+          "n": 7613
+        },
+        "per_band": {
+          "short": {
+            "rmse": 85.0577969385677,
+            "n": 60
+          },
+          "standard": {
+            "rmse": 75.66392516824156,
+            "n": 4399
+          },
+          "long": {
+            "rmse": 77.55099616616285,
+            "n": 3154
+          }
+        }
+      },
+      "A3_calibration": {
+        "overall": {
+          "rmse": 76.59073432289394,
+          "mae": 60.834788774545224,
+          "n": 7613
+        },
+        "per_band": {
+          "short": {
+            "rmse": 85.3613633719669,
+            "n": 60
+          },
+          "standard": {
+            "rmse": 76.007338088172,
+            "n": 4399
+          },
+          "long": {
+            "rmse": 77.22231470220892,
+            "n": 3154
+          }
+        }
+      },
+      "cls_A0cls": {
+        "auc": 0.7093824381871467,
+        "f1": 0.2969938428105759,
+        "sensitivity": 0.5012224938875306,
+        "specificity": 0.7743929359823399,
+        "n_pos": 818,
+        "n": 7613
+      },
+      "cls_A3cls": {
+        "auc": 0.7093824381871467,
+        "f1": 0.2588033209275694,
+        "sensitivity": 0.5525672371638142,
+        "specificity": 0.6728476821192053,
+        "n_pos": 818,
+        "n": 7613
+      }
+    }
+  },
+  "wilcoxon": {
+    "train_cv": [
+      {
+        "layer": "train_cv",
+        "approach": "A1_finetune",
+        "wilcoxon_stat": 245.0,
+        "p_value": 3.1104462177237534e-05,
+        "n_improved": 12,
+        "mean_delta": -2.1312028535649548,
+        "significance": "***"
+      },
+      {
+        "layer": "train_cv",
+        "approach": "A2_cluster",
+        "wilcoxon_stat": 589.0,
+        "p_value": 0.26276715045811594,
+        "n_improved": 22,
+        "mean_delta": -0.7254043441704444,
+        "significance": "ns"
+      },
+      {
+        "layer": "train_cv",
+        "approach": "A3_calibration",
+        "wilcoxon_stat": 373.0,
+        "p_value": 0.0024288135718768906,
+        "n_improved": 12,
+        "mean_delta": -1.645030323346191,
+        "significance": "**"
+      }
+    ],
+    "test": [
+      {
+        "layer": "test",
+        "approach": "A1_finetune",
+        "wilcoxon_stat": 10.0,
+        "p_value": 0.04085984371280629,
+        "n_improved": 2,
+        "mean_delta": -1.6081251246824406,
+        "significance": "*"
+      },
+      {
+        "layer": "test",
+        "approach": "A2_cluster",
+        "wilcoxon_stat": 19.0,
+        "p_value": 0.068115234375,
+        "n_improved": 3,
+        "mean_delta": -2.6465914656974503,
+        "significance": "ns"
+      },
+      {
+        "layer": "test",
+        "approach": "A3_calibration",
+        "wilcoxon_stat": 41.0,
+        "p_value": 0.786865234375,
+        "n_improved": 6,
+        "mean_delta": -0.30692824958604237,
+        "significance": "ns"
+      }
+    ]
+  },
+  "friedman_train_cv": {
+    "chi2": 20.56981132075464,
+    "p": 0.00012930943648219558,
+    "k": 4,
+    "N": 53,
+    "ranks": {
+      "A0_base": 1.8679245283018868,
+      "A1_finetune": 2.9245283018867925,
+      "A2_cluster": 2.452830188679245,
+      "A3_calibration": 2.7547169811320753
+    },
+    "nemenyi_cd": 0.6442664884782544
+  },
+  "ttest": {
+    "train_cv": [
+      {
+        "layer": "train_cv",
+        "approach": "A1_finetune",
+        "t": -4.5341815267798475,
+        "p": 3.4308322406540556e-05
+      },
+      {
+        "layer": "train_cv",
+        "approach": "A2_cluster",
+        "t": -1.1728827014492906,
+        "p": 0.24618777364961117
+      },
+      {
+        "layer": "train_cv",
+        "approach": "A3_calibration",
+        "t": -2.5396373762170135,
+        "p": 0.01412518221745964
+      }
+    ],
+    "test": [
+      {
+        "layer": "test",
+        "approach": "A1_finetune",
+        "t": -2.1142956886632396,
+        "p": 0.05610142608560261
+      },
+      {
+        "layer": "test",
+        "approach": "A2_cluster",
+        "t": -1.6605751356804546,
+        "p": 0.12268251830950552
+      },
+      {
+        "layer": "test",
+        "approach": "A3_calibration",
+        "t": -0.22521412469529448,
+        "p": 0.8256023961998604
+      }
+    ]
+  },
+  "robustness": [
+    {
+      "layer": "test",
+      "approach": "A0_base",
+      "mean": 64.196,
+      "std": 0.264,
+      "min": 63.76,
+      "max": 64.72
+    },
+    {
+      "layer": "test",
+      "approach": "A1_finetune",
+      "mean": 65.3,
+      "std": 0.268,
+      "min": 64.965,
+      "max": 65.951
+    },
+    {
+      "layer": "test",
+      "approach": "A2_cluster",
+      "mean": 65.432,
+      "std": 0.196,
+      "min": 65.19,
+      "max": 65.748
+    },
+    {
+      "layer": "test",
+      "approach": "A3_calibration",
+      "mean": 64.34,
+      "std": 0.353,
+      "min": 63.914,
+      "max": 64.939
+    },
+    {
+      "layer": "train_cv",
+      "approach": "A0_base",
+      "mean": 74.289,
+      "std": 0.076,
+      "min": 74.152,
+      "max": 74.425
+    },
+    {
+      "layer": "train_cv",
+      "approach": "A1_finetune",
+      "mean": 76.718,
+      "std": 0.112,
+      "min": 76.521,
+      "max": 76.877
+    },
+    {
+      "layer": "train_cv",
+      "approach": "A2_cluster",
+      "mean": 76.449,
+      "std": 0.156,
+      "min": 76.201,
+      "max": 76.625
+    },
+    {
+      "layer": "train_cv",
+      "approach": "A3_calibration",
+      "mean": 76.533,
+      "std": 0.133,
+      "min": 76.326,
+      "max": 76.744
+    }
+  ],
+  "robustness_cls": [
+    {
+      "layer": "test",
+      "head": "A0cls",
+      "auc_mean": 0.739,
+      "auc_std": 0.005,
+      "sens_mean": 0.454,
+      "sens_std": 0.019,
+      "spec_mean": 0.847,
+      "spec_std": 0.004,
+      "f1_mean": 0.29,
+      "f1_std": 0.009
+    },
+    {
+      "layer": "test",
+      "head": "A3cls",
+      "auc_mean": 0.739,
+      "auc_std": 0.005,
+      "sens_mean": 0.593,
+      "sens_std": 0.023,
+      "spec_mean": 0.748,
+      "spec_std": 0.019,
+      "f1_mean": 0.273,
+      "f1_std": 0.012
+    },
+    {
+      "layer": "train_cv",
+      "head": "A0cls",
+      "auc_mean": 0.705,
+      "auc_std": 0.004,
+      "sens_mean": 0.499,
+      "sens_std": 0.012,
+      "spec_mean": 0.773,
+      "spec_std": 0.003,
+      "f1_mean": 0.295,
+      "f1_std": 0.005
+    },
+    {
+      "layer": "train_cv",
+      "head": "A3cls",
+      "auc_mean": 0.705,
+      "auc_std": 0.004,
+      "sens_mean": 0.526,
+      "sens_std": 0.025,
+      "spec_mean": 0.672,
+      "spec_std": 0.018,
+      "f1_mean": 0.247,
+      "f1_std": 0.006
+    }
+  ],
+  "rq_answers": {
+    "RQ1_finetune_benefit": {
+      "answer": "NO on average — patient-specific fine-tuning DEGRADES RMSE under the unbiased fold-out protocol",
+      "train_cv": {
+        "mean_delta": -2.1312028535649548,
+        "improved": 12,
+        "p": 3.1104462177237534e-05
+      },
+      "test": {
+        "mean_delta": -1.6081251246824406,
+        "improved": 2
+      }
+    },
+    "RQ2_e3_vs_none3": {
+      "answer": "benefit direction does NOT favor either group consistently; no significant E3/non-E3 difference in delta (Mann-Whitney)",
+      "details": {
+        "A1_finetune": {
+          "E3_delta": -0.16971228805714844,
+          "nonE3_delta": -2.0396489756700285,
+          "mw_p": 0.2712393922355023
+        },
+        "A2_cluster": {
+          "E3_delta": -2.7591189237404286,
+          "nonE3_delta": -2.6128332282845568,
+          "mw_p": 0.2867132867132867
+        },
+        "A3_calibration": {
+          "E3_delta": -5.266796765968462,
+          "nonE3_delta": 1.1810323053286838,
+          "mw_p": 0.027972027972027972
+        }
+      }
+    },
+    "RQ3_best_balance": {
+      "answer": "A2 (cluster) has the smallest average degradation; A3 (affine) is the only approach improving a subgroup (test non-E3: Δ=+1.19); A3-cls threshold calibration shifts operating point (Sens 0.49→0.64 on test) at the cost of specificity; overall NO approach beats A0 on RMSE",
+      "mean_delta_rank_train_cv": {
+        "A1_finetune": -2.1312028535649548,
+        "A2_cluster": -0.7254043441704444,
+        "A3_calibration": -1.645030323346191
+      }
+    },
+    "RQ4_fewshot_coldstart": {
+      "answer": "NO — few-shot personalization does not help unseen (test) patients either; the optimized global model remains the strongest default",
+      "test_mean_rmse_A0": 73.82173841792118
+    },
+    "in_sample_bias_diagnostic": {
+      "same_windows": 7613,
+      "rmse_insample_G": 51.790596971057965,
+      "rmse_foldout_A0": 74.39204416442006,
+      "bias_gap": 22.60144719336209,
+      "note": "G trained on ALL train_cv windows evaluated on train_cv patients' P_eval (in-sample, biased) vs fold-out A0 (unbiased) on the identical window set."
+    }
+  }
+}

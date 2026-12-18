@@ -1,0 +1,31 @@
+{
+  "datasets": {
+    "hupa": {
+      "n_patients": 25,
+      "n_rows": 309392,
+      "n_valid_glu": 309392,
+      "n_bolus_events": 3591,
+      "n_basal_windows": 193941,
+      "n_carb_windows_raw": 2646,
+      "n_meal_events_grouped": 2582,
+      "mean_days_per_patient": 42.9676388888889,
+      "source": "Mendeley Data v1 (DOI 10.17632/3hbcscwz44.1), official 'Download All' zip",
+      "license": "CC BY 4.0"
+    },
+    "t1duom": {
+      "n_patients": 17,
+      "n_rows": 356146,
+      "n_valid_glu": 356116,
+      "n_bolus_events": 5326,
+      "n_basal_windows": 19189,
+      "n_meal_events": 4248,
+      "n_exercise_events": 22485,
+      "mean_days_per_patient": 98.34697712418301,
+      "source": "GitHub official mirror sharpic/ManchesterCSCoordinatedDiabetesStudy (= Zenodo v1.0.1), Glucose/Basal/Bolus/Nutrition/Activity subsets",
+      "license": "CC BY 4.0",
+      "basal_U_per_day_mean": 16.914285714285715,
+      "basal_U_per_day_min": 0.5,
+      "basal_U_per_day_max": 50.7
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "hupa": {
+    "n_windows_h30": 309167,
+    "n_windows_h60": 309017,
+    "n_patients_with_windows": 25,
+    "n_drop_log_rows": 450,
+    "drop_reason_counts": {
+      "NO_TARGET": 450
+    },
+    "hypo_rate_h30": 0.06577674848868087,
+    "hypo_rate_h60": 0.06573424763038926,
+    "mean_y_h30": 141.43168809191374,
+    "mean_y_h60": 141.43148044629777,
+    "file": "external_windows_hupa.csv.gz"
+  },
+  "t1duom": {
+    "n_windows_h30": 325239,
+    "n_windows_h60": 323649,
+    "n_patients_with_windows": 17,
+    "n_drop_log_rows": 31394,
+    "drop_reason_counts": {
+      "NO_TARGET": 31394
+    },
+    "hypo_rate_h30": 0.023742540101279366,
+    "hypo_rate_h60": 0.02377884683716001,
+    "mean_y_h30": 145.15679946131965,
+    "mean_y_h60": 145.14614397078327,
+    "file": "external_windows_t1duom.csv.gz"
+  },
+  "top_shift_features": [
+    {
+      "feature": "gap_prev",
+      "dataset": "hupa",
+      "smd": -2.971
+    },
+    {
+      "feature": "gap_prev",
+      "dataset": "t1duom",
+      "smd": -2.951
+    },
+    {
+      "feature": "slot_unspecified",
+      "dataset": "hupa",
+      "smd": 2.82
+    },
+    {
+      "feature": "slot_unspecified",
+      "dataset": "t1duom",
+      "smd": 2.82
+    },
+    {
+      "feature": "dt_next",
+      "dataset": "t1duom",
+      "smd": -2.68
+    },
+    {
+      "feature": "dt_next",
+      "dataset": "hupa",
+      "smd": -2.679
+    },
+    {
+      "feature": "gap_prev2",
+      "dataset": "hupa",
+      "smd": -1.443
+    },
+    {
+      "feature": "gap_prev2",
+      "dataset": "t1duom",
+      "smd": -1.428
+    },
+    {
+      "feature": "tw_mean_48h",
+      "dataset": "hupa",
+      "smd": -1.016
+    },
+    {
+      "feature": "iob_long",
+      "dataset": "hupa",
+      "smd": -0.915
+    }
+  ]
+}

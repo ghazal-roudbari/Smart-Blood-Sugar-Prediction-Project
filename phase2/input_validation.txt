@@ -1,0 +1,55 @@
+PHASE 2 - STEP 2.0: INPUT VALIDATION
+======================================================================
+windows.csv shape = (11975, 43)
+patient_splits.csv shape = (66, 6)
+
+--- RESULTS ---
+  [OK] A1 n_windows matches Phase 1 :: 11975 vs expected 11975
+  [OK] A2 n_patients matches Phase 1 :: 66 vs expected 66
+  [OK] A3 windows.csv has 43 columns :: 43 cols
+  [OK] A4 band counts match :: got {'standard': 7010, 'long': 4853, 'short': 112}
+  [OK] B1 test patients = 13 :: 13
+  [OK] B2 train_cv patients = 53 :: 53
+  [OK] B3 no patient in both train and test :: overlap=0
+  [OK] B4 test+train cover all 66 usable patients :: union=66
+  [OK] B5 fold patient counts balanced {1:11,2:11,3:11,4:10,5:10} :: got {1: 11, 2: 11, 3: 11, 4: 10, 5: 10}
+  [OK] B6 test windows = 2483 :: 2483
+  [OK] B7 train_cv windows = 9492 :: 9492
+  [OK] B8 windows split_role consistent with splits table
+  [OK] B9 glucose mean train vs test within 15 mg/dL :: train=165.1, test=158.9
+  [OK] B10 hypo prevalence train vs test within 5pp :: train=11.35%, test=9.02%
+  [OK] C1 y_next in plausible glucose range [10,600] :: min=15.0, max=499.0
+  [OK] C2 y_hypo_next == (y_next<70)
+  [OK] C3 y_severe_next == (y_next<54)
+  [OK] C4 origin_code is a glucose code
+  [OK] C5 dt_next in [20,1440] :: min=20.0, max=1440.0
+  [OK] C6 dt_next median = 360 min :: median=360.0
+  [OK] C7 hypo prevalence ~10.86% :: got 10.86%
+  [OK] C8 severe prevalence ~5.24% :: got 5.24%
+  [OK] D1 numeric model features = 32 :: got 32
+  [OK] D2 slot categorical feature present
+  [OK] D3 dt_next feature present
+  [OK] D4 total model features = 34 (32 numeric + slot + dt_next) :: got 34
+  [OK] D5 no numeric feature with >30% NaN
+  [OK] D6 slot has expected glucose-slot categories :: got ['post_breakfast', 'post_lunch', 'post_supper', 'pre_breakfast', 'pre_lunch', 'pre_snack', 'pre_supper', 'unspecified']
+  [OK] E1 summary n_windows matches file :: 11975 vs 11975
+  [OK] E2 summary band_counts match file
+  [OK] E3 summary split test windows matches
+  [OK] E4 summary split train windows matches
+  [OK] E5 summary h30/h60 pairs match :: h30=13, h60=65
+  [OK] E6 feature_dictionary non-empty (>=20 rows) :: 25 rows
+
+--- KEY NUMBERS (for Phase 2 reference) ---
+  windows=11975  patients=66  model_features=34 (32 numeric + slot[8] + dt_next)
+  bands: {'standard': 7010, 'long': 4853, 'short': 112}
+  test: 13 patients / 2483 windows (glucose_mean=158.9, hypo=9.02%)
+  train_cv: 53 patients / 9492 windows (glucose_mean=165.1, hypo=11.35%)
+  folds (patient counts): {1: 11, 2: 11, 3: 11, 4: 10, 5: 10}
+  hypo prevalence overall: 10.86%  severe: 5.24%
+  dt_next: median=360 min, p25=245, p75=536
+  pt_* NaN rates: pt_med_hist=1.1%, pt_std_hist=1.1%, pt_hypo_rate_hist=1.1%, pt_n_hist=0.0%
+  top NaN numeric features: pt_med_hist=1.1%, pt_std_hist=1.1%, pt_hypo_rate_hist=1.1%, ex_0_2h=0.0%, g_prev2=0.0%
+  slot one-hot will yield 7 dummy columns (drop_first) -> X total = 40 columns
+
+TOTAL: 34 passed, 0 failed
+VERDICT: inputs validated -> safe to proceed to step 2.1

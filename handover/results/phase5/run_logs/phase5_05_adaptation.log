@@ -1,0 +1,11 @@
+[مدل‌های منجمد] بارگذاری/بازتولید parity — فقط ارزیابی
+=== E5a: رژیم کم‌تراکم (فرمول‌بندی AIM'94 روی داده‌ی خارجی) ===
+[E5a] پنجره‌های کم‌تراکم: 7918 ({'hupa': 3956, 't1duom': 3962})
+[E5a hupa] G RMSE=56.60 | pers RMSE=63.11 | pmean RMSE=58.00 | Wilcoxon p=4.542e-05 (G بهتر 22/25)
+[E5a t1duom] G RMSE=57.56 | pers RMSE=66.80 | pmean RMSE=59.87 | Wilcoxon p=1.526e-05 (G بهتر 17/17)
+=== E5b: کالیبراسیون affine بیمار-محور (اکتشافی — الگوی A3 فاز ۳) ===
+[E5b hupa h30] بیماران=25 | RMSE میانگین سطح بیمار: G=62.85 → affine=93.33 | بهبود در 4/25 | Wilcoxon p=2.664e-05
+[E5b hupa h60] بیماران=25 | RMSE میانگین سطح بیمار: G=63.64 → affine=92.11 | بهبود در 4/25 | Wilcoxon p=1.007e-05
+[E5b t1duom h30] بیماران=17 | RMSE میانگین سطح بیمار: G=54.01 → affine=74.29 | بهبود در 6/17 | Wilcoxon p=0.015
+[E5b t1duom h60] بیماران=17 | RMSE میانگین سطح بیمار: G=54.56 → affine=72.20 | بهبود در 5/17 | Wilcoxon p=0.003159
+[ذخیره] sparse_regime_eval.csv + affine_calibration_eval.csv

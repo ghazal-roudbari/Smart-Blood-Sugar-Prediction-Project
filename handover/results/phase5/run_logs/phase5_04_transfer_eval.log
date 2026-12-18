@@ -1,0 +1,33 @@
+[مدل‌های منجمد] بازتولید parity فاز ۲/۳/۴ (آموزش روی train_cv با تنظیمات قفل)...
+[مدل‌های منجمد] G: 22 ویژگی | سر هیپو: 18 ویژگی
+[داده] hupa: 618184 پنجره
+[داده] t1duom: 648888 پنجره
+[hupa_h30] G_frozen: RMSE=53.76 MAE=41.24 ClarkeA+B=87.7 ParkesA+B=88.1 ParkesD+E=1.2 MARD=32.7
+[hupa_h30] persistence: RMSE=20.61 MAE=14.15 ClarkeA+B=98.5 ParkesA+B=99.5 ParkesD+E=0.0 MARD=10.9
+[hupa_h30] linear_extrap: RMSE=29.10 MAE=14.11 ClarkeA+B=98.9 ParkesA+B=99.4 ParkesD+E=0.0 MARD=10.9
+[hupa_h30] patient_mean: RMSE=53.97 MAE=41.99 ClarkeA+B=88.2 ParkesA+B=86.5 ParkesD+E=1.5 MARD=35.2
+[hupa_h30] آلارم τ*=0.3981: AUC=0.649 Sens=0.005 Spec=0.997 بار=6.6/بیمار-هفته
+[hupa_h30] اپیزودها=24 تشخیص‌شده=12 (Sens رویدادی=0.500) FP خارج اپیزود=48
+[hupa_h30] Wilcoxon سطح بیمار p=5.96e-08 (G بهتر در 0/25) | Friedman p=5.867e-12 | 95%CI G=[57.22,68.51] | McNemar p=0
+[hupa_h60] G_frozen: RMSE=54.30 MAE=41.60 ClarkeA+B=87.6 ParkesA+B=87.7 ParkesD+E=1.2 MARD=32.9
+[hupa_h60] persistence: RMSE=34.39 MAE=24.04 ClarkeA+B=96.3 ParkesA+B=97.0 ParkesD+E=0.2 MARD=18.6
+[hupa_h60] linear_extrap: RMSE=62.11 MAE=32.97 ClarkeA+B=95.3 ParkesA+B=96.2 ParkesD+E=0.3 MARD=25.5
+[hupa_h60] patient_mean: RMSE=54.14 MAE=42.10 ClarkeA+B=88.1 ParkesA+B=86.4 ParkesD+E=1.6 MARD=35.3
+[hupa_h60] آلارم τ*=0.3981: AUC=0.649 Sens=0.005 Spec=0.997 بار=6.6/بیمار-هفته
+[hupa_h60] اپیزودها=24 تشخیص‌شده=11 (Sens رویدادی=0.458) FP خارج اپیزود=78
+[hupa_h60] Wilcoxon سطح بیمار p=5.96e-08 (G بهتر در 0/25) | Friedman p=1.588e-09 | 95%CI G=[57.92,69.41] | McNemar p=0
+[t1duom_h30] G_frozen: RMSE=54.03 MAE=40.45 ClarkeA+B=91.8 ParkesA+B=93.0 ParkesD+E=0.5 MARD=28.4
+[t1duom_h30] persistence: RMSE=30.00 MAE=19.44 ClarkeA+B=97.9 ParkesA+B=98.3 ParkesD+E=0.1 MARD=14.5
+[t1duom_h30] linear_extrap: RMSE=496.96 MAE=102.71 ClarkeA+B=94.4 ParkesA+B=95.9 ParkesD+E=2.1 MARD=84.8
+[t1duom_h30] patient_mean: RMSE=52.71 MAE=40.46 ClarkeA+B=91.7 ParkesA+B=90.9 ParkesD+E=0.9 MARD=31.4
+[t1duom_h30] آلارم τ*=0.3981: AUC=0.667 Sens=0.000 Spec=1.000 بار=0.0/بیمار-هفته
+[t1duom_h30] اپیزودها=21 تشخیص‌شده=0 (Sens رویدادی=0.000) FP خارج اپیزود=9
+[t1duom_h30] Wilcoxon سطح بیمار p=3.052e-05 (G بهتر در 1/17) | Friedman p=5.315e-06 | 95%CI G=[47.86,60.62] | McNemar p=0
+[t1duom_h60] G_frozen: RMSE=54.44 MAE=40.61 ClarkeA+B=91.7 ParkesA+B=92.7 ParkesD+E=0.5 MARD=28.5
+[t1duom_h60] persistence: RMSE=42.90 MAE=30.21 ClarkeA+B=96.0 ParkesA+B=95.8 ParkesD+E=0.3 MARD=22.4
+[t1duom_h60] linear_extrap: RMSE=980.71 MAE=206.59 ClarkeA+B=87.3 ParkesA+B=90.0 ParkesD+E=2.8 MARD=169.0
+[t1duom_h60] patient_mean: RMSE=52.66 MAE=40.43 ClarkeA+B=91.7 ParkesA+B=90.9 ParkesD+E=0.9 MARD=31.4
+[t1duom_h60] آلارم τ*=0.3981: AUC=0.633 Sens=0.000 Spec=1.000 بار=0.0/بیمار-هفته
+[t1duom_h60] اپیزودها=21 تشخیص‌شده=0 (Sens رویدادی=0.000) FP خارج اپیزود=9
+[t1duom_h60] Wilcoxon سطح بیمار p=0.0008392 (G بهتر در 1/17) | Friedman p=1.62e-08 | 95%CI G=[48.28,61.34] | McNemar p=0
+[ذخیره] همه‌ی جدول‌های فاز ۵ + external_predictions.npz

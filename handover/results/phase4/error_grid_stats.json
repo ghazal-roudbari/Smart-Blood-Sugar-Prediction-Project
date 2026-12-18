@@ -1,0 +1,282 @@
+{
+  "global_test": {
+    "layer": "global_test",
+    "label": "سراسری test (۸ مدل)",
+    "n_windows": 2483,
+    "n_patients": 13,
+    "patient_zoneA_matrix_shape": [
+      13,
+      8
+    ],
+    "wilcoxon_vs_base": [
+      {
+        "vs": "naive",
+        "model": "slot_naive",
+        "statistic": 43.0,
+        "p_value": 0.892578125,
+        "mean_diff": -0.0005464005211056504
+      },
+      {
+        "vs": "naive",
+        "model": "ridge",
+        "statistic": 15.0,
+        "p_value": 0.05973901545539241,
+        "mean_diff": 0.042383994327622514
+      },
+      {
+        "vs": "naive",
+        "model": "arima",
+        "statistic": 3.0,
+        "p_value": 0.012515318690073973,
+        "mean_diff": 0.04373408859261123
+      },
+      {
+        "vs": "naive",
+        "model": "xgb_default",
+        "statistic": 2.0,
+        "p_value": 0.0037017494066892425,
+        "mean_diff": 0.05998266620280102
+      },
+      {
+        "vs": "naive",
+        "model": "bPSO_PSO",
+        "statistic": 14.0,
+        "p_value": 0.026611328125,
+        "mean_diff": 0.05829463327773428
+      },
+      {
+        "vs": "naive",
+        "model": "bGWO_PSO",
+        "statistic": 16.0,
+        "p_value": 0.039794921875,
+        "mean_diff": 0.05482089880131118
+      },
+      {
+        "vs": "naive",
+        "model": "Hyb_PSO",
+        "statistic": 10.0,
+        "p_value": 0.022909099354356588,
+        "mean_diff": 0.05060979120971844
+      }
+    ],
+    "friedman": {
+      "chi2": 19.35687022900759,
+      "p_value": 0.007139930415473168,
+      "df": 7,
+      "mean_ranks": {
+        "naive": 6.076923076923077,
+        "slot_naive": 6.461538461538462,
+        "ridge": 3.9615384615384617,
+        "arima": 4.1923076923076925,
+        "xgb_default": 3.6538461538461537,
+        "bPSO_PSO": 3.8461538461538463,
+        "bGWO_PSO": 3.8846153846153846,
+        "Hyb_PSO": 3.923076923076923
+      },
+      "nemenyi_cd_0.05": 2.9120906050993147,
+      "n_patients": 13
+    },
+    "mcnemar_vs_base": [
+      {
+        "vs": "naive",
+        "model": "slot_naive",
+        "statistic": 1.3373362445414847,
+        "p_value": 0.2475042736534553,
+        "n01": 440,
+        "n10": 476
+      },
+      {
+        "vs": "naive",
+        "model": "ridge",
+        "statistic": 6.948968512486428,
+        "p_value": 0.008386757649037624,
+        "n01": 501,
+        "n10": 420
+      },
+      {
+        "vs": "naive",
+        "model": "arima",
+        "statistic": 18.27848101265823,
+        "p_value": 1.9085093925452767e-05,
+        "n01": 413,
+        "n10": 298
+      },
+      {
+        "vs": "naive",
+        "model": "xgb_default",
+        "statistic": 22.504796163069546,
+        "p_value": 2.0961956570531015e-06,
+        "n01": 486,
+        "n10": 348
+      },
+      {
+        "vs": "naive",
+        "model": "bPSO_PSO",
+        "statistic": 20.332938388625593,
+        "p_value": 6.507071386385732e-06,
+        "n01": 488,
+        "n10": 356
+      },
+      {
+        "vs": "naive",
+        "model": "bGWO_PSO",
+        "statistic": 17.653272101033295,
+        "p_value": 2.650588804287146e-05,
+        "n01": 498,
+        "n10": 373
+      },
+      {
+        "vs": "naive",
+        "model": "Hyb_PSO",
+        "statistic": 21.340749414519905,
+        "p_value": 3.844714660194981e-06,
+        "n01": 495,
+        "n10": 359
+      }
+    ]
+  },
+  "patient_test": {
+    "layer": "patient_test",
+    "label": "بیمار-محور test (A0–A3)",
+    "n_windows": 2020,
+    "n_patients": 13,
+    "patient_zoneA_matrix_shape": [
+      13,
+      4
+    ],
+    "wilcoxon_vs_base": [
+      {
+        "vs": "A0",
+        "model": "A1",
+        "statistic": 22.0,
+        "p_value": 0.32806478170083675,
+        "mean_diff": -0.008617096617950265
+      },
+      {
+        "vs": "A0",
+        "model": "A2",
+        "statistic": 31.0,
+        "p_value": 0.5302845968336095,
+        "mean_diff": -0.006520660272697925
+      },
+      {
+        "vs": "A0",
+        "model": "A3",
+        "statistic": 32.0,
+        "p_value": 0.9291527647091152,
+        "mean_diff": -0.004282865759783289
+      }
+    ],
+    "friedman": {
+      "chi2": 1.0661157024793368,
+      "p_value": 0.7852595330388478,
+      "df": 3,
+      "mean_ranks": {
+        "A0": 2.5,
+        "A1": 2.730769230769231,
+        "A2": 2.230769230769231,
+        "A3": 2.5384615384615383
+      },
+      "nemenyi_cd_0.05": 1.3008637170189699,
+      "n_patients": 13
+    },
+    "mcnemar_vs_base": [
+      {
+        "vs": "A0",
+        "model": "A1",
+        "statistic": 1.3045822102425877,
+        "p_value": 0.2533779235125254,
+        "n01": 174,
+        "n10": 197
+      },
+      {
+        "vs": "A0",
+        "model": "A2",
+        "statistic": 0.0035211267605633804,
+        "p_value": 0.9526820322826719,
+        "n01": 141,
+        "n10": 143
+      },
+      {
+        "vs": "A0",
+        "model": "A3",
+        "statistic": 0.7612612612612613,
+        "p_value": 0.3829341021856191,
+        "n01": 118,
+        "n10": 104
+      }
+    ]
+  },
+  "patient_traincv": {
+    "layer": "patient_traincv",
+    "label": "بیمار-محور train_cv (A0–A3)",
+    "n_windows": 7613,
+    "n_patients": 53,
+    "patient_zoneA_matrix_shape": [
+      53,
+      4
+    ],
+    "wilcoxon_vs_base": [
+      {
+        "vs": "A0",
+        "model": "A1",
+        "statistic": 511.0,
+        "p_value": 0.3126538337264736,
+        "mean_diff": -0.004937441406726252
+      },
+      {
+        "vs": "A0",
+        "model": "A2",
+        "statistic": 531.5,
+        "p_value": 0.5622399332494302,
+        "mean_diff": 0.00475923888130648
+      },
+      {
+        "vs": "A0",
+        "model": "A3",
+        "statistic": 547.5,
+        "p_value": 0.5179050035904396,
+        "mean_diff": -0.007091258503305816
+      }
+    ],
+    "friedman": {
+      "chi2": 1.0158415841583923,
+      "p_value": 0.7974188368380293,
+      "df": 3,
+      "mean_ranks": {
+        "A0": 2.443396226415094,
+        "A1": 2.6226415094339623,
+        "A2": 2.3962264150943398,
+        "A3": 2.5377358490566038
+      },
+      "nemenyi_cd_0.05": 0.6442664884782544,
+      "n_patients": 53
+    },
+    "mcnemar_vs_base": [
+      {
+        "vs": "A0",
+        "model": "A1",
+        "statistic": 7.96313672922252,
+        "p_value": 0.004773960938678545,
+        "n01": 691,
+        "n10": 801
+      },
+      {
+        "vs": "A0",
+        "model": "A2",
+        "statistic": 17.917910447761194,
+        "p_value": 2.3064037457221076e-05,
+        "n01": 529,
+        "n10": 677
+      },
+      {
+        "vs": "A0",
+        "model": "A3",
+        "statistic": 26.780125195618155,
+        "p_value": 2.2796993548457323e-07,
+        "n01": 546,
+        "n10": 732
+      }
+    ]
+  }
+}

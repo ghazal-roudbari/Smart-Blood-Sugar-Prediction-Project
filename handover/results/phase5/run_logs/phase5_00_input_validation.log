@@ -1,0 +1,13 @@
+[QA-گزارش] phase1: exists=True, zero_failed=True
+[QA-گزارش] phase2: exists=True, zero_failed=True
+[QA-گزارش] phase3: exists=True, zero_failed=True
+[QA-گزارش] phase4: exists=True, zero_failed=True
+[کروموزوم] G: 22 ویژگی | سر هیپو: 18 ویژگی
+[مرجع] RMSE test سراسری G = 65.6365 (انتظار ۶۵.۶۴±0.5) ⇒ OK
+[HUPA] بیماران: 25
+[HUPA] گلوکز: n=309392, min=40, max=444, mean=141 mg/dL
+[T1D-UOM] بیماران: 17
+[T1D-UOM] گلوکز (mg/dL پس از ×۱۸): n=340201, min=40, max=499, mean=147
+[hupa] میانه‌ی فاصله‌ی خوانش = 5 دقیقه
+[t1duom] میانه‌ی فاصله‌ی خوانش = 5 دقیقه
+[پایان] checks=8, failed=0

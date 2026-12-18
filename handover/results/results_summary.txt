@@ -1,0 +1,9 @@
+Total pipeline runtime: 8.5 min
+Train/Test: 614/154 (stratified, random_state=42)
+CV: 5-fold stratified; fitness = CV F1 (FS: minus 0.01*frac_selected)
+
+Best solutions:
+  bGWO-FS features : ['Pregnancies', 'Glucose', 'BMI', 'Age']
+  bPSO-FS features : ['Pregnancies', 'Glucose', 'BMI', 'Age']
+  PSO-SVM params   : C=49.726, gamma=0.00116
+  Hyb-PSO          : features=['Glucose', 'BloodPressure', 'BMI', 'DiabetesPedigreeFunction', 'Age'], C=11.030, gamma=0.00451

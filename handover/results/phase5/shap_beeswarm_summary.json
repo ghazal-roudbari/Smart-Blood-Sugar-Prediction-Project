@@ -1,0 +1,10 @@
+{
+  "shap_version": "0.54.1",
+  "n_eval_G": 3000,
+  "n_eval_cls": 3000,
+  "sampling": "identical to phase 4 (seed=42)",
+  "outputs": [
+    "/home/z/my-project/work/handover/results/phase4/shap_G/fig_shap_G_beeswarm.png",
+    "/home/z/my-project/work/handover/results/phase4/shap_cls/fig_shap_cls_beeswarm.png"
+  ]
+}

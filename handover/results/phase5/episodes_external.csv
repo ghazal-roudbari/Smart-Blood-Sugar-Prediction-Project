@@ -1,0 +1,5 @@
+dataset,horizon,n_episodes,ep_sensitivity,n_detected,fp_alarms_outside_episodes,fp_per_30days
+hupa,h30,24,0.5,12,48,1.3415194311999015
+hupa,h60,24,0.4583333333333333,11,78,2.1810273405136704
+t1duom,h30,21,0.0,0,9,0.1615643148974931
+t1duom,h60,21,0.0,0,9,0.16159849507245122

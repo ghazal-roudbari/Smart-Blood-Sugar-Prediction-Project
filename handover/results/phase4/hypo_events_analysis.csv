@@ -1,0 +1,3 @@
+layer,n_episodes,n_episodes_detected,event_sensitivity,n_patients_with_episode,mean_episode_length,n_false_alarms_far,false_alarms_per_30days,total_observation_days
+train_cv,313,213,0.6805111821086262,50,2.6134185303514377,473,5.60267191866891,2532.720138888889
+test,69,43,0.6231884057971014,13,2.449275362318841,138,5.738029169469943,721.5020833333333

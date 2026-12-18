@@ -1,0 +1,62 @@
+{
+  "seed": 42,
+  "formulation": "next-reading forecasting (variable horizon) + horizon-stratified evaluation",
+  "n_windows": 11975,
+  "n_patients": 66,
+  "band_counts": {
+    "standard": 7010,
+    "long": 4853,
+    "short": 112
+  },
+  "band_dt_ranges_min": {
+    "short": "<=120",
+    "standard": "120-360",
+    "long": ">360"
+  },
+  "split_summary": {
+    "test": {
+      "patients": 13,
+      "windows": 2483,
+      "hypo_rate_pct": 9.02,
+      "glucose_mean": 158.9
+    },
+    "train_cv": {
+      "patients": 53,
+      "windows": 9492,
+      "hypo_rate_pct": 11.35,
+      "glucose_mean": 165.1
+    }
+  },
+  "hypo_prevalence_pct": 10.86,
+  "severe_prevalence_pct": 5.24,
+  "dt_next_median_min": 360.0,
+  "dt_next_p25_min": 245.0,
+  "dt_next_p75_min": 536.0,
+  "h30_matched_pairs": 13,
+  "h60_matched_pairs": 65,
+  "n_model_features": 34,
+  "leakage_rules": [
+    "features use events with ts <= origin (same-minute co-observed)",
+    "expanding patient stats strictly BEFORE origin (>=5 readings else NaN)",
+    "target = next reading, dt_next in [20,1440] min",
+    "censored (HI/LO) readings excluded from numeric series and targets",
+    "same-timestamp duplicate glucose readings collapsed (mean, specific code kept)",
+    "patient-level split: no subject spans train/test"
+  ],
+  "parameters": {
+    "min_hist": 3,
+    "max_prev_gap_min": 1440,
+    "max_next_gap_min": 1440,
+    "min_next_gap_min": 20,
+    "tau_reg": 100.0,
+    "tau_long": 900.0,
+    "h30_band": [
+      15,
+      45
+    ],
+    "h60_band": [
+      45,
+      105
+    ]
+  }
+}

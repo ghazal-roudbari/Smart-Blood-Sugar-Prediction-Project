@@ -1,0 +1,9 @@
+{
+  "note": "exploratory D27; AIM'94 formulation on 1/72 sparse subsample; median dt_next documented",
+  "median_dt_next": 260.0,
+  "band_counts": {
+    "long": 2996,
+    "standard": 2840,
+    "short": 2082
+  }
+}
